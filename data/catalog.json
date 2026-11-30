@@ -1090,25 +1090,25 @@
    "id": "AMI01.px",
    "text": "AMI01: Ägeda müokardiinfarktiga (ÄMI) hospitaliseeritud isikud ja haigestumuskordajad 100 000 elaniku kohta soo ja vanuserühma järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/08AMI/AMI01.px",
-   "updated": "2026-03-26T10:57:43"
+   "updated": "2026-11-24T14:11:09"
   },
   {
    "id": "AMI02.px",
    "text": "AMI02: Ägeda müokardiinfarktiga hospitaliseeritud patsiendid (juhud) soo, vanuserühma ja infarkti alatüübi järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/08AMI/AMI02.px",
-   "updated": "2026-03-26T10:57:43"
+   "updated": "2026-11-24T13:56:46"
   },
   {
    "id": "AMI04.px",
    "text": "AMI04: Ägeda müokardiinfarktiga hospitaliseeritud patsientidel riskitegurite olemasolu soo ja vanuserühma järgi (%)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/08AMI/AMI04.px",
-   "updated": "2026-03-26T10:57:43"
+   "updated": "2026-11-24T14:11:56"
   },
   {
    "id": "AMI05.px",
    "text": "AMI05: Ägeda müokardiinfarktiga hospitaliseeritud patsientide ravi algus ja surm 24 tunni jooksul hospitaliseerimisest soo ja vanuserühma järgi (%)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/08AMI/AMI05.px",
-   "updated": "2026-03-26T10:57:43"
+   "updated": "2026-11-24T14:13:30"
   },
   {
    "id": "VIG10.px",
@@ -2230,43 +2230,43 @@
    "id": "KK01.px",
    "text": "KK01: Tervishoiukulud teenuse ja rahastamismudeli järgi (tuhat eurot)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK01.px",
-   "updated": "2026-03-29T22:19:28"
+   "updated": "2026-11-23T15:24:59"
   },
   {
    "id": "KK02.px",
    "text": "KK02: Tervishoiukulud teenuse pakkuja ja rahastamismudeli järgi (tuhat eurot)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK02.px",
-   "updated": "2026-03-30T10:45:39"
+   "updated": "2026-11-23T10:54:09"
   },
   {
    "id": "KK03.px",
    "text": "KK03: Tervishoiukulud teenuse ja teenuse pakkuja järgi (tuhat eurot)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK03.px",
-   "updated": "2026-03-30T10:45:39"
+   "updated": "2026-11-23T10:55:20"
   },
   {
    "id": "KK04.px",
    "text": "KK04: Tervishoiukulude näitajad ühe inimese kohta teenuse järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK04.px",
-   "updated": "2026-03-30T10:45:39"
+   "updated": "2026-11-23T10:33:39"
   },
   {
    "id": "KK05.px",
    "text": "KK05: Tervishoiukulude näitajad",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK05.px",
-   "updated": "2026-03-30T10:45:39"
+   "updated": "2026-11-23T10:56:33"
   },
   {
    "id": "KK06.px",
    "text": "KK06: Tervishoiukulud rahastamisallika ja rahastamismudeli järgi (tuhat eurot)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK06.px",
-   "updated": "2026-03-30T10:45:39"
+   "updated": "2026-11-23T10:52:07"
   },
   {
    "id": "KK07.px",
    "text": "KK07: Tervishoiusüsteemi investeeringud põhivarasse teenuse pakkuja järgi (tuhat eurot)",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/10Tervishoiukulud/KK07.px",
-   "updated": "2026-03-30T10:45:39"
+   "updated": "2026-11-23T11:02:23"
   },
   {
    "id": "KK10.px",
