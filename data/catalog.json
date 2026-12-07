@@ -352,7 +352,7 @@
    "id": "SD15.px",
    "text": "SD15: Surmade esialgsed registreerimisandmed põhjuse, maakonna ja kuu järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/04Surmad/SD15.px",
-   "updated": "2026-11-04T11:52:47"
+   "updated": "2026-12-02T16:40:31"
   },
   {
    "id": "SD21.px",
@@ -821,6 +821,30 @@
    "text": "PK40: Pahaloomuliste kasvajate haigestumuskordajad 100 000 elaniku kohta paikmegruppide / valitud paikmete, soo ja maakonna järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK40.px",
    "updated": "2026-09-18T12:56:39"
+  },
+  {
+   "id": "PK42.px",
+   "text": "PK42: Meestel elupuhuselt diagnoositud valitud vähipaikmete esmasjuhtude jaotus staadiumi järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK42.px",
+   "updated": "2026-12-02T14:39:59"
+  },
+  {
+   "id": "PK43.px",
+   "text": "PK43: Naistel elupuhuselt diagnoositud valitud vähipaikmete esmasjuhtude jaotus staadiumi järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK43.px",
+   "updated": "2026-12-02T14:40:22"
+  },
+  {
+   "id": "PK46.px",
+   "text": "PK46: Meeste soliidkasvajate esmasjuhtude jaotus vähipaikme ja leviku järgi diagnoosimisel",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK46.px",
+   "updated": "2026-12-02T15:18:29"
+  },
+  {
+   "id": "PK47.px",
+   "text": "PK47: Naiste soliidkasvajate esmasjuhtude jaotus vähipaikme ja leviku järgi diagnoosimisel",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK47.px",
+   "updated": "2026-12-02T15:18:49"
   },
   {
    "id": "PKH1.px",
@@ -16515,11 +16539,6 @@
     "title": "THV21: PUUDEGA INIMESED MAAKONNA JÄRGI, 1. JAANUAR"
    },
    {
-    "id": "THV84.PX",
-    "path": "/sotsiaalelu/tervishoid/puudega-inimesed/puudega-leibkonnad",
-    "title": "THV84: LEIBKONNAD ELUKOHA, ELURUUMI SEISUNDI JA PUUDEGA LEIBKONNALIIKME OLEMASOLU JÄRGI"
-   },
-   {
     "id": "THV85.PX",
     "path": "/sotsiaalelu/tervishoid/puudega-inimesed/puudega-leibkonnad",
     "title": "THV85: LEIBKONNAD ELUKOHA, ELURUUMI VEEVÄRGI JA PUUDEGA LEIBKONNALIIKME OLEMASOLU JÄRGI"
@@ -16578,6 +16597,11 @@
     "id": "RL607.PX",
     "path": "/rahvaloendus/rel2000/pikaajalise-haiguse-vei-puudega-rahvastik",
     "title": "RL607: PIKAAJALISE HAIGUSE VÕI PUUDEGA RAHVASTIK VANUSE, SOTSIAAL-MAJANDUSLIKU STAATUSE JA TÖÖNÄDALAPIKKUSE JÄRGI*"
+   },
+   {
+    "id": "THV84.PX",
+    "path": "/sotsiaalelu/tervishoid/puudega-inimesed/puudega-leibkonnad",
+    "title": "THV84: LEIBKONNAD ELUKOHA, ELURUUMI SEISUNDI JA LEIBKONNA PUUDELISUSE TÜÜBI JÄRGI"
    },
    {
     "id": "THV602.PX",
