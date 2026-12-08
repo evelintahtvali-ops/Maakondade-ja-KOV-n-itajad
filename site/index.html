@@ -81,6 +81,12 @@
         <button data-f="all">Kõik koos</button>
       </span>
     </label>
+    <label id="sort-wrap" style="display:none">Järjesta
+      <span class="seg" id="sortby">
+        <button data-s="tase">Tase</button>
+        <button data-s="muutus">Kasvutempo %</button>
+      </span>
+    </label>
     <button id="copy" class="secondary">Kopeeri memo tekst</button>
   </div>
   <div id="content"></div>
@@ -93,7 +99,7 @@
   <p class="note">Värvid: <span class="g">&nbsp;roheline&nbsp;</span> Eesti keskmisest parem, <span class="a">&nbsp;kollane&nbsp;</span> keskmise lähedal (±1,5%), <span class="r">&nbsp;punane&nbsp;</span> keskmisest halvem. Koht 1 = parim; kui näitajal pole head/halba suunda, on järjestus suuremast väiksemani. Andmed uuenevad automaatselt kord nädalas (Statistikaamet, Tervise Arengu Instituut, TEHIK, Justiitsandmete statistika).</p>
 </main>
 <script>
-const S = {data:null, area:'Rapla maakond', tab:'profile', ind:null, filter:'kov'};
+const S = {data:null, area:'Rapla maakond', tab:'profile', ind:null, filter:'kov', sort:'tase'};
 const lvlOf = n => /maakond$/i.test(n) ? 'maakond' : 'kov';
 const county = n => lvlOf(n)==='maakond' ? n : (S.data.kov_county[n]||'');
 const shortUnit = u => u==='%'?'%':(u==='€'?' €':'');
@@ -229,6 +235,7 @@ function renderCmp(){
   const c = document.getElementById('content');
   const ind = S.data.indicators.find(i=>i.id===S.ind);
   if (!ind){ c.innerHTML=''; return; }
+  if (S.sort==='muutus') return renderChange(c, ind);
   const hasKov = Object.keys(ind.values).some(k=>lvlOf(k)==='kov');
   let mode = S.filter;
   if (!hasKov && mode!=='maakond') mode='maakond';
@@ -275,6 +282,48 @@ function renderCmp(){
     h += `<tr class="${name===sel?'sel':''} ${isMk?'mk':''}" data-a="${esc(name)}"><td>${k}.</td><td>${esc(name)}${mode==='all'?`<span class="tag ${isMk?'mk':''}">${isMk?'maakond':'KOV'}</span>`:''}</td><td class="small">${isMk?'':esc(county(name))}</td><td class="num">${fmt(v,ind.unit)}</td><td class="num ${st==='n'?'':st}">${diff}</td><td class="small">${changeTxt(ind,name,true)}</td><td class="barcell"><div class="bar ${st==='n'?'':st}" style="width:${Math.max(1,Math.abs(v)/max*100)}%"></div></td></tr>`;
   }
   h += `</table><p class="note">${ind.note?esc(ind.note)+' │ ':''}Ühik: ${esc(ind.unit||'—')} │ Allikas: <a href="${ind.source_url}" target="_blank">${srcName(ind)}, ${esc(ind.table||'')}</a> │ Klõpsa real, et see piirkond valida.</p>`;
+  c.innerHTML = h;
+  c.querySelectorAll('tr[data-a]').forEach(tr=>tr.onclick=()=>{S.area=tr.dataset.a;document.getElementById('area').value=S.area;render();});
+  const selRow = c.querySelector('tr.sel'); if (selRow && S.scroll){ selRow.scrollIntoView({block:'center'}); S.scroll=false; }
+}
+
+/* ---------- KASVUTEMPO ---------- */
+function renderChange(c, ind){
+  if (!ind.prev){ c.innerHTML = `<h2>${esc(ind.name)}</h2><div class="empty">Selle näitaja kohta pole võrdlusaasta andmeid. Vali „Tase“.</div>`; return; }
+  const hasKov = Object.keys(ind.values).some(k=>lvlOf(k)==='kov');
+  let mode = S.filter; if (!hasKov && mode!=='maakond') mode='maakond';
+  const rel = k => { const p=ind.prev.values[k], v=ind.values[k]; return (p==null||v==null||p===0) ? null : (v/p-1)*100; };
+  const eRel = (ind.prev.eesti!=null && ind.eesti!=null) ? (ind.eesti/ind.prev.eesti-1)*100 : null;
+  const dir = ind.higher_is_better===false ? 1 : -1;   // langus parem -> kasvav järjestus
+  const order = pool => pool.filter(k=>rel(k)!=null).sort((a,b)=>dir*(rel(a)-rel(b)));
+  const list = order(poolFor(ind, mode, S.area));
+  const sel = ind.values[S.area]!=null ? S.area : county(S.area);
+  const stC = r => { if (ind.higher_is_better==null || eRel==null) return 'n'; const better = ind.higher_is_better ? r-eRel : eRel-r; return better>1?'g':better<-1?'r':'a'; };
+  const pct = r => (r>0?'+':r<0?'−':'±')+num1(Math.abs(r))+'%';
+  const max = Math.max(...list.map(k=>Math.abs(rel(k))), Math.abs(eRel||0), 1);
+  const span = `${ind.prev.year} → ${ind.year}`;
+  let h = `<h2>${esc(ind.name)}: kasvutempo ${span} <a class="dl" href="${ind.source_url}" target="_blank">andmed ↗</a></h2>`;
+  if (rel(sel)!=null){
+    const own = order(poolFor(ind, lvlOf(sel))); const rk = own.indexOf(sel)+1;
+    const r = rel(sel), st = stC(r);
+    const cmp = eRel==null ? '' : (Math.abs(r-eRel)<=1 ? 'Eestiga samas tempos' : (Math.abs(r) > Math.abs(eRel) && Math.sign(r)===Math.sign(eRel) ? (r>0?'kasvab kiiremini kui Eestis':'langeb kiiremini kui Eestis') : (Math.sign(r)!==Math.sign(eRel) ? (r>0?'kasvab, kuigi Eestis langeb':'langeb, kuigi Eestis kasvab') : (r>0?'kasvab aeglasemalt kui Eestis':'langeb aeglasemalt kui Eestis'))));
+    h += `<div class="summary">
+      <div class="card ${st}"><div class="lbl">${esc(sel)} (${span})</div><div class="big">${pct(r)}</div><div class="lbl">${fmt(ind.prev.values[sel],ind.unit)} → ${fmt(ind.values[sel],ind.unit)}</div><div class="lbl" style="margin-top:4px;font-style:italic">${cmp}</div></div>
+      <div class="card"><div class="lbl">Eesti (${span})</div><div class="big">${eRel==null?'–':pct(eRel)}</div><div class="lbl">${fmt(ind.prev.eesti,ind.unit)} → ${fmt(ind.eesti,ind.unit)}</div></div>
+      <div class="card"><div class="lbl">Koht kasvutempo järgi ${lvlOf(sel)==='kov'?'KOV-ide':'maakondade'} seas</div><div class="big">${rk}/${own.length}</div><div class="lbl">${ind.higher_is_better==null?'suurimast kasvust väikseimani':'1 = kõige soodsam muutus'}</div></div>
+    </div>`;
+  }
+  h += `<table class="cmp"><tr><th>Koht</th><th>Piirkond</th><th>Maakond</th><th style="text-align:right">${esc(ind.prev.year)}</th><th style="text-align:right">${esc(ind.year)}</th><th style="text-align:right">Kasvutempo</th><th style="text-align:right">vs Eesti tempo</th><th class="barcell"></th></tr>`;
+  const rows = list.map(k=>[k, rel(k)]);
+  if (eRel!=null){ let at = rows.findIndex(r=>dir*(r[1]-eRel)>0); if (at<0) at=rows.length; rows.splice(at,0,['__EESTI__',eRel]); }
+  let n=0;
+  for (const [name,r] of rows){
+    if (name==='__EESTI__'){ h += `<tr class="eesti"><td></td><td>Eesti</td><td></td><td class="num">${fmt(ind.prev.eesti,ind.unit)}</td><td class="num">${fmt(ind.eesti,ind.unit)}</td><td class="num">${pct(r)}</td><td></td><td class="barcell"><div class="bar e" style="width:${Math.max(1,Math.abs(r)/max*100)}%"></div></td></tr>`; continue; }
+    n++; const st=stC(r), isMk=lvlOf(name)==='maakond';
+    const vs = eRel==null ? '' : `${r-eRel>0?'+':r-eRel<0?'−':'±'}${num1(Math.abs(r-eRel))} pp`;
+    h += `<tr class="${name===sel?'sel':''} ${isMk?'mk':''}" data-a="${esc(name)}"><td>${n}.</td><td>${esc(name)}${mode==='all'?`<span class="tag ${isMk?'mk':''}">${isMk?'maakond':'KOV'}</span>`:''}</td><td class="small">${isMk?'':esc(county(name))}</td><td class="num small">${fmt(ind.prev.values[name],ind.unit)}</td><td class="num">${fmt(ind.values[name],ind.unit)}</td><td class="num"><b>${pct(r)}</b></td><td class="num ${st==='n'?'':st}">${vs}</td><td class="barcell"><div class="bar ${st==='n'?'':st}" style="width:${Math.max(1,Math.abs(r)/max*100)}%"></div></td></tr>`;
+  }
+  h += `</table><p class="note">Kasvutempo = muutus protsentides perioodil ${span}. Roheline: muutus on Eesti omast soodsam (üle 1 pp); punane: ebasoodsam. ${ind.note?esc(ind.note)+' │ ':''}Ühik: ${esc(ind.unit||'—')}</p>`;
   c.innerHTML = h;
   c.querySelectorAll('tr[data-a]').forEach(tr=>tr.onclick=()=>{S.area=tr.dataset.a;document.getElementById('area').value=S.area;render();});
   const selRow = c.querySelector('tr.sel'); if (selRow && S.scroll){ selRow.scrollIntoView({block:'center'}); S.scroll=false; }
@@ -373,12 +422,15 @@ function render(){
   document.getElementById('tab-cmp').classList.toggle('active',S.tab==='cmp');
   document.getElementById('ind-wrap').style.display = S.tab==='cmp'?'flex':'none';
   document.getElementById('filter-wrap').style.display = S.tab==='cmp'?'flex':'none';
+  document.getElementById('sort-wrap').style.display = S.tab==='cmp'?'flex':'none';
+  document.querySelectorAll('#sortby button').forEach(b=>b.classList.toggle('active',b.dataset.s===S.sort));
   document.querySelectorAll('#filter button').forEach(b=>b.classList.toggle('active',b.dataset.f===S.filter));
   S.tab==='profile'?renderProfile():renderCmp();
-  try{ history.replaceState(null,'','#'+new URLSearchParams({t:S.tab,a:S.area,n:S.ind||'',f:S.filter})); }catch(e){}
+  try{ history.replaceState(null,'','#'+new URLSearchParams({t:S.tab,a:S.area,n:S.ind||'',f:S.filter,s:S.sort})); }catch(e){}
 }
 document.getElementById('area').onchange=e=>{S.area=e.target.value;S.scroll=true;render();};
 document.getElementById('indicator').onchange=e=>{S.ind=e.target.value;S.scroll=true;render();};
+document.querySelectorAll('#sortby button').forEach(b=>b.onclick=()=>{S.sort=b.dataset.s;S.scroll=true;render();});
 document.querySelectorAll('#filter button').forEach(b=>b.onclick=()=>{S.filter=b.dataset.f;S.scroll=true;render();});
 document.getElementById('tab-profile').onclick=()=>{S.tab='profile';render();};
 document.getElementById('tab-cmp').onclick=()=>{S.tab='cmp';S.scroll=true;render();};
@@ -389,7 +441,7 @@ document.getElementById('copy').onclick=async()=>{
 document.getElementById('memo-all').onchange=()=>document.getElementById('copy').click();
 fetch('data/indicators.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   S.data=d;
-  try{ const p=new URLSearchParams(location.hash.slice(1)); if(p.get('t'))S.tab=p.get('t'); if(p.get('a'))S.area=p.get('a'); if(p.get('n'))S.ind=p.get('n'); if(p.get('f'))S.filter=p.get('f'); }catch(e){}
+  try{ const p=new URLSearchParams(location.hash.slice(1)); if(p.get('t'))S.tab=p.get('t'); if(p.get('a'))S.area=p.get('a'); if(p.get('n'))S.ind=p.get('n'); if(p.get('f'))S.filter=p.get('f'); if(p.get('s'))S.sort=p.get('s'); }catch(e){}
   const nk=d.areas.kov.length;
   document.getElementById('updated').textContent=`Andmed uuendatud ${d.generated.replace('T',' ').replace('Z',' UTC')} │ ${d.indicators.length} näitajat │ ${d.areas.maakond.length} maakonda, ${nk} KOV-i`;
   fillAreas(); fillInds(); render();
