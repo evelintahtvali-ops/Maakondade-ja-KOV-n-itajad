@@ -2313,8 +2313,8 @@
     "eesti": 23.9,
     "n": 15,
     "sample": {
-     "Valga maakond": 22.2,
-     "Jõgeva maakond": 30.8,
+     "Rapla maakond": 23.7,
+     "Võru maakond": 25.9,
      "Hiiu maakond": 30.8
     }
    },
@@ -2323,9 +2323,9 @@
     "eesti": 24.2,
     "n": 15,
     "sample": {
-     "Lääne maakond": 29.0,
-     "Harju maakond": 21.1,
-     "Jõgeva maakond": 30.8
+     "Hiiu maakond": 35.0,
+     "Võru maakond": 25.2,
+     "Viljandi maakond": 30.1
     }
    },
    "2024/2025": {
@@ -2333,9 +2333,9 @@
     "eesti": 23.5,
     "n": 15,
     "sample": {
-     "Põlva maakond": 30.7,
-     "Viljandi maakond": 29.6,
-     "Võru maakond": 24.6
+     "Harju maakond": 20.2,
+     "Rapla maakond": 24.4,
+     "Põlva maakond": 30.7
     }
    },
    "2025/2026": {
@@ -2343,19 +2343,19 @@
     "eesti": 26.3,
     "n": 15,
     "sample": {
-     "Lääne-Viru maakond": 31.7,
-     "Hiiu maakond": 45.2,
-     "Jõgeva maakond": 34.4
+     "Ida-Viru maakond": 18.5,
+     "Jõgeva maakond": 34.4,
+     "Harju maakond": 22.5
     }
    },
    "2026/2027": {
-    "date": "2026-12-06",
-    "eesti": 18.6,
+    "date": "2026-12-12",
+    "eesti": 19.3,
     "n": 15,
     "sample": {
-     "Põlva maakond": 25.6,
-     "Harju maakond": 15.4,
-     "Ida-Viru maakond": 14.1
+     "Saare maakond": 22.6,
+     "Hiiu maakond": 31.9,
+     "Tartu maakond": 26.8
     }
    }
   },
@@ -2372,9 +2372,9 @@
     "eesti": 23.9,
     "n": 15,
     "sample": {
-     "Järva maakond": 25.9,
-     "Jõgeva maakond": 30.8,
-     "Hiiu maakond": 30.8
+     "Põlva maakond": 31.0,
+     "Hiiu maakond": 30.8,
+     "Viljandi maakond": 27.3
     }
    },
    "2023/2024": {
@@ -2383,8 +2383,8 @@
     "n": 15,
     "sample": {
      "Rapla maakond": 23.8,
-     "Põlva maakond": 30.4,
-     "Valga maakond": 21.3
+     "Hiiu maakond": 35.0,
+     "Lääne-Viru maakond": 28.0
     }
    },
    "2024/2025": {
@@ -2392,9 +2392,9 @@
     "eesti": 23.5,
     "n": 15,
     "sample": {
-     "Valga maakond": 22.0,
-     "Lääne-Viru maakond": 28.1,
-     "Rapla maakond": 24.4
+     "Saare maakond": 26.9,
+     "Põlva maakond": 30.7,
+     "Viljandi maakond": 29.6
     }
    },
    "2025/2026": {
@@ -2402,25 +2402,25 @@
     "eesti": 26.3,
     "n": 15,
     "sample": {
-     "Võru maakond": 29.8,
-     "Saare maakond": 31.2,
-     "Põlva maakond": 33.7
+     "Järva maakond": 33.1,
+     "Rapla maakond": 25.7,
+     "Jõgeva maakond": 34.4
     }
    },
    "2026/2027": {
-    "date": "2026-12-06",
-    "eesti": 18.6,
+    "date": "2026-12-12",
+    "eesti": 19.3,
     "n": 15,
     "sample": {
-     "Tartu maakond": 25.7,
-     "Saare maakond": 22.0,
-     "Lääne-Viru maakond": 24.6
+     "Põlva maakond": 26.3,
+     "Pärnu maakond": 19.0,
+     "Rapla maakond": 14.2
     }
    }
   },
-  "year": "2026/2027 seis 2026-12-06",
+  "year": "2026/2027 seis 2026-12-12",
   "n_areas": 15,
-  "eesti": 18.6
+  "eesti": 19.3
  },
  {
   "id": "kuriteod_koik",

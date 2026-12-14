@@ -802,7 +802,7 @@
    "id": "PK10.px",
    "text": "PK10: Pahaloomuliste kasvajate esmasjuhud paikme, soo ja vanuserühma järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK10.px",
-   "updated": "2026-09-18T10:08:32"
+   "updated": "2026-12-01T14:02:10"
   },
   {
    "id": "PK20.px",
@@ -814,7 +814,7 @@
    "id": "PK30.px",
    "text": "PK30: Pahaloomuliste kasvajate haigestumuse vanuskordajad 100 000 elaniku kohta paikme ja soo järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK30.px",
-   "updated": "2026-09-18T11:34:43"
+   "updated": "2026-12-01T14:01:38"
   },
   {
    "id": "PK40.px",
@@ -826,25 +826,25 @@
    "id": "PK42.px",
    "text": "PK42: Meestel elupuhuselt diagnoositud valitud vähipaikmete esmasjuhtude jaotus staadiumi järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK42.px",
-   "updated": "2026-12-02T14:39:59"
+   "updated": "2026-12-04T15:39:55"
   },
   {
    "id": "PK43.px",
    "text": "PK43: Naistel elupuhuselt diagnoositud valitud vähipaikmete esmasjuhtude jaotus staadiumi järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK43.px",
-   "updated": "2026-12-02T14:40:22"
+   "updated": "2026-12-04T15:39:55"
   },
   {
    "id": "PK46.px",
    "text": "PK46: Meeste soliidkasvajate esmasjuhtude jaotus vähipaikme ja leviku järgi diagnoosimisel",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK46.px",
-   "updated": "2026-12-02T15:18:29"
+   "updated": "2026-12-04T15:39:55"
   },
   {
    "id": "PK47.px",
    "text": "PK47: Naiste soliidkasvajate esmasjuhtude jaotus vähipaikme ja leviku järgi diagnoosimisel",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK47.px",
-   "updated": "2026-12-02T15:18:49"
+   "updated": "2026-12-04T15:39:55"
   },
   {
    "id": "PKH1.px",
@@ -1882,13 +1882,13 @@
    "id": "THT001.px",
    "text": "THT001: Tervishoiutöötajad, täidetud ametikohad ja ületunnid ameti järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT001.px",
-   "updated": "2026-06-02T10:45:27"
+   "updated": "2026-12-08T14:35:54"
   },
   {
    "id": "THT002.px",
    "text": "THT002: Tervishoiutöötajad soo, vanuse ja ameti järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT002.px",
-   "updated": "2026-05-28T09:41:34"
+   "updated": "2026-12-08T14:38:37"
   },
   {
    "id": "THT003.px",
@@ -1900,31 +1900,31 @@
    "id": "THT004.px",
    "text": "THT004: Tervishoiutöötajate keskmine vanus soo ja ameti järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT004.px",
-   "updated": "2026-06-02T10:48:09"
+   "updated": "2026-12-08T14:41:40"
   },
   {
    "id": "THT005.px",
    "text": "THT005: Tervishoiutöötajate keskmine vanus ametiala ja tervishoiuteenuse osutaja liigi järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT005.px",
-   "updated": "2026-06-02T10:49:04"
+   "updated": "2026-12-08T14:44:00"
   },
   {
    "id": "THT006.px",
    "text": "THT006: Tervishoiutöötajad, täidetud ametikohad ja ületunnid ametiala ja tervishoiuteenuse osutaja liigi järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT006.px",
-   "updated": "2026-06-02T10:50:02"
+   "updated": "2026-12-08T14:46:00"
   },
   {
    "id": "THT007.px",
    "text": "THT007: Tervishoiutöötajad ja täidetud ametikohad ametiala ja tervishoiuteenuse osutaja omaniku liigi järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT007.px",
-   "updated": "2026-06-02T10:51:12"
+   "updated": "2026-12-08T15:10:43"
   },
   {
    "id": "THT008.px",
    "text": "THT008: Tervishoiutöötajad ametiala ja lepingulise koormuse järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT008.px",
-   "updated": "2026-06-02T10:52:22"
+   "updated": "2026-12-08T15:15:39"
   },
   {
    "id": "THT009.px",
@@ -1960,7 +1960,7 @@
    "id": "THT014.px",
    "text": "THT014: Tervishoiutöötajad, täidetud ametikohad ja ületunnid ametiala ja maakonna järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/05Tootajad/THT014.px",
-   "updated": "2026-06-02T11:07:52"
+   "updated": "2026-12-08T15:15:22"
   },
   {
    "id": "THT020.px",
@@ -2392,7 +2392,7 @@
    "id": "HH10.px",
    "text": "HH10: Tervishoiutöötajad ja täidetud ametikohad haigla järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/04THressursid/11HAHaiglad/HH10.px",
-   "updated": "2026-05-27T16:07:47"
+   "updated": "2026-12-08T14:33:02"
   },
   {
    "id": "HH11.px",
@@ -14530,625 +14530,685 @@
    "id": "NU0101.px",
    "text": "NU0101: Enesehinnang oma praegusele tervisele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/01Tervis/NU0101.px",
-   "updated": "2025-06-25T09:52:13"
+   "updated": "2026-12-04T14:11:07"
   },
   {
-   "id": "NU0102.px",
-   "text": "NU0102: Vaimse tervise probleemide levimus kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
-   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/01Tervis/NU0102.px",
-   "updated": "2025-06-25T09:52:06"
+   "id": "NU0103.px",
+   "text": "NU0103: Hinnang oma vaimsele tervisele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/01Tervis/NU0103.px",
+   "updated": "2026-12-04T14:11:08"
+  },
+  {
+   "id": "NU0104.px",
+   "text": "NU0104: Eluga rahulolu kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/01Tervis/NU0104.px",
+   "updated": "2026-12-04T14:11:15"
   },
   {
    "id": "NU0201.px",
    "text": "NU0201: Tavaliste sigarettide proovimine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU0201.px",
-   "updated": "2026-03-30T18:47:21"
+   "updated": "2026-12-04T14:09:42"
   },
   {
    "id": "NU0202.px",
    "text": "NU0202: Igapäevane tavaliste sigarettide suitsetamine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU0202.px",
-   "updated": "2026-03-30T18:47:21"
+   "updated": "2026-12-04T14:09:42"
+  },
+  {
+   "id": "NU02025.px",
+   "text": "NU02025: E-sigarettide proovimine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU02025.px",
+   "updated": "2026-12-04T14:09:42"
   },
   {
    "id": "NU0203.px",
    "text": "NU0203: Tavaliste sigarettide suitsetamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU0203.px",
-   "updated": "2026-03-30T18:47:22"
+   "updated": "2026-12-04T14:09:42"
   },
   {
    "id": "NU0204.px",
    "text": "NU0204: E-sigarettide suitsetamise (veipimise) sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU0204.px",
-   "updated": "2026-03-30T18:47:22"
+   "updated": "2026-12-04T14:09:42"
+  },
+  {
+   "id": "NU02045.px",
+   "text": "NU02045: Nikotiinipatjade (snus, valge tups) tarvitamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU02045.px",
+   "updated": "2026-12-04T14:09:42"
   },
   {
    "id": "NU0205.px",
    "text": "NU0205: Muude tubakatoodete suitsetamise/tarvitamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/02Tubakas/NU0205.px",
-   "updated": "2026-03-30T18:47:21"
+   "updated": "2026-12-04T14:09:42"
   },
   {
    "id": "NU0301.px",
    "text": "NU0301: Alkoholi proovimine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/03Alkohol/NU0301.px",
-   "updated": "2026-03-30T18:47:39"
+   "updated": "2026-12-04T14:17:02"
   },
   {
    "id": "NU0302.px",
    "text": "NU0302: Purjus olemine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/03Alkohol/NU0302.px",
-   "updated": "2026-03-30T18:47:39"
+   "updated": "2026-12-04T14:17:02"
   },
   {
    "id": "NU0303.px",
    "text": "NU0303: Alkoholi tarvitamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/03Alkohol/NU0303.px",
-   "updated": "2026-03-30T18:47:39"
+   "updated": "2026-12-04T14:17:02"
   },
   {
    "id": "NU0304.px",
    "text": "NU0304: Purjus olemise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/03Alkohol/NU0304.px",
-   "updated": "2026-03-30T18:47:39"
+   "updated": "2026-12-04T14:17:02"
   },
   {
    "id": "NU0305.px",
    "text": "NU0305: Hinnang oma vanema(te) alkoholi tarvitamisele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/03Alkohol/NU0305.px",
-   "updated": "2026-03-30T18:47:39"
+   "updated": "2026-12-04T14:17:02"
   },
   {
    "id": "NU0306.px",
    "text": "NU0306: Hinnang sõprade ja tuttavate hulgale, kes tarvitavad liiga palju alkoholi kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/03Alkohol/NU0306.px",
-   "updated": "2026-03-30T18:47:39"
+   "updated": "2026-12-04T14:17:02"
   },
   {
    "id": "NU0401.px",
    "text": "NU0401: Narkootikumide (sh kanepi) tarvitamine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0401.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:27"
   },
   {
    "id": "NU0402.px",
    "text": "NU0402: Narkootikumide (sh kanepi) korduv tarvitamine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0402.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0403.px",
    "text": "NU0403: Narkootikumide (sh kanepi) korduv tarvitamine elu jooksul (% elu jooksul narkootikume tarvitanud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0403.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0404.px",
    "text": "NU0404: Narkootikumide (sh kanepi) tarvitamine viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0404.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0405.px",
    "text": "NU0405: Kanepitoodete tarvitamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0405.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0406.px",
-   "text": "NU0406: Muude narkootiliste ainete (va kanepitooted) tarvitamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "text": "NU0406: Muude narkootiliste ainete (v.a kanepitooted) tarvitamise sagedus viimase nelja nädala jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0406.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0407.px",
    "text": "NU0407: Narkootikumide proovimine või tarvitamine perekonnas kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0407.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0408.px",
    "text": "NU0408: Hinnang sõprade ja tuttavate hulgale, kes on tarvitanud narkootikume kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0408.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0409.px",
    "text": "NU0409: Erinevate narkootikumide (sh kanepi) tarvitamine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/04Narkootikum/NU0409.px",
-   "updated": "2026-03-30T18:48:07"
+   "updated": "2026-12-04T14:22:28"
   },
   {
    "id": "NU0501.px",
    "text": "NU0501: Hinnang oma teadmistele, mis on HIV, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/05HIVteadmised/NU0501.px",
-   "updated": "2026-03-30T18:48:28"
+   "updated": "2026-12-04T15:54:28"
   },
   {
    "id": "NU0502.px",
    "text": "NU0502: Teadmine, et HIVi nakatumise riski on võimalik vähendada, kui kasutada iga seksuaalvahekorra ajal kondoomi, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/05HIVteadmised/NU0502.px",
-   "updated": "2026-03-30T18:48:28"
+   "updated": "2026-12-08T10:55:26"
   },
   {
    "id": "NU0503.px",
    "text": "NU0503: Teadmine, et inimene, kes näeb terve välja, võib olla nakatunud HIVi, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/05HIVteadmised/NU0503.px",
-   "updated": "2026-03-30T18:48:28"
+   "updated": "2026-12-08T10:55:41"
   },
   {
    "id": "NU0504.px",
    "text": "NU0504: Teadmine, et inimene võib nakatuda HIVi, kui ta süstib süstlaga, mida on keegi enne teda kasutanud, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/05HIVteadmised/NU0504.px",
-   "updated": "2026-03-30T18:48:28"
+   "updated": "2026-12-08T10:55:57"
   },
   {
    "id": "NU0505.px",
    "text": "NU0505: Teadmine, et HIVi nakatumise riski on võimalik vähendada, kui olla seksuaalvahekorras vaid ühe nakatumata ja truu partneriga, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/05HIVteadmised/NU0505.px",
-   "updated": "2026-03-30T18:48:28"
+   "updated": "2026-12-08T10:56:18"
   },
   {
    "id": "NU0506.px",
    "text": "NU0506: Korrektsed teadmised HIVi levikuteedest kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/05HIVteadmised/NU0506.px",
-   "updated": "2026-03-30T18:48:28"
+   "updated": "2026-12-08T10:56:37"
   },
   {
    "id": "NU0601.px",
    "text": "NU0601: Nõustumine väidetega HIVi levikust olmekontaktide kaudu kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/06HIVAIDSuskumused/NU0601.px",
-   "updated": "2026-03-30T18:48:46"
+   "updated": "2026-12-04T14:30:00"
   },
   {
    "id": "NU0602.px",
    "text": "NU0602: Ekslikud arusaamad HIVi levikust olmekontaktide kaudu kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/06HIVAIDSuskumused/NU0602.px",
-   "updated": "2026-03-30T18:48:46"
+   "updated": "2026-12-04T14:30:00"
   },
   {
    "id": "NU0603.px",
    "text": "NU0603: Nõustumine väidetega, mis on seotud uskumustega HIVi ja AIDSi kohta, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/06HIVAIDSuskumused/NU0603.px",
-   "updated": "2026-03-30T18:48:45"
+   "updated": "2026-12-04T14:30:00"
   },
   {
    "id": "NU0701.px",
-   "text": "NU0701: Teadmine seksuaalsel teel levivatesse infektsioonidesse naktumise võimaluste kohta kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "text": "NU0701: Teadmine seksuaalsel teel levivatesse infektsioonidesse nakatumise võimaluste kohta kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/07STinfektsioonid/NU0701.px",
-   "updated": "2026-03-30T18:49:03"
+   "updated": "2026-12-08T14:15:34"
   },
   {
    "id": "NU0702.px",
    "text": "NU0702: Korrektsed teadmised seksuaalsel teel levivate infektsioonide levikuteedest kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/07STinfektsioonid/NU0702.px",
-   "updated": "2026-03-30T18:49:03"
+   "updated": "2026-12-04T14:34:05"
   },
   {
    "id": "NU0703.px",
    "text": "NU0703: Teadmised seksuaalsel teel levivate infektsioonide vältimise meetoditest kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/07STinfektsioonid/NU0703.px",
-   "updated": "2026-03-30T18:49:03"
+   "updated": "2026-12-04T14:34:05"
   },
   {
    "id": "NU0704.px",
    "text": "NU0704: Korrektsed teadmised seksuaalsel teel levivate infektsioonide vältimise meetoditest kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/07STinfektsioonid/NU0704.px",
-   "updated": "2026-03-30T18:49:03"
+   "updated": "2026-12-04T14:34:05"
   },
   {
    "id": "NU0801.px",
    "text": "NU0801: Noored, kellel on tekkinud seksuaalsel teel levivasse infektsiooni nakatumise kahtlus viimase 12 kuu jooksul (% elu jooksul seksuaalvahekorras olnud noortest), kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/08HIVtest/NU0801.px",
-   "updated": "2026-03-30T18:49:20"
+   "updated": "2026-12-04T14:41:56"
   },
   {
    "id": "NU0802.px",
    "text": "NU0802: HIVi suhtes testimine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/08HIVtest/NU0802.px",
-   "updated": "2026-03-30T18:49:20"
+   "updated": "2026-12-04T14:42:24"
   },
   {
    "id": "NU0803.px",
    "text": "NU0803: HIVi suhtes testimine viimase 12 jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/08HIVtest/NU0803.px",
-   "updated": "2026-03-30T18:49:20"
+   "updated": "2026-12-04T14:43:03"
   },
   {
    "id": "NU0804.px",
    "text": "NU0804: Teadmised HIV-testi tegemise võimalustest kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/08HIVtest/NU0804.px",
-   "updated": "2026-03-30T18:49:20"
+   "updated": "2026-12-04T14:43:39"
   },
   {
    "id": "NU0901.px",
    "text": "NU0901: Hinnang kondoomide tõhususele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0901.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:16:16"
   },
   {
    "id": "NU0902.px",
    "text": "NU0902: Hinnang kondoomide mugavusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0902.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:16:37"
   },
   {
    "id": "NU0903.px",
    "text": "NU0903: Hinnang kondoomide käepärasusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0903.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0904.px",
    "text": "NU0904: Hinnang kondoomide mõjule seksuaalse naudingu saavutamisel kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0904.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0905.px",
    "text": "NU0905: Hinnang kondoomide kättesaadavusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0905.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0906.px",
    "text": "NU0906: Hinnang kondoomidele, kuivõrd need meeldivad sõpradele, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0906.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0907.px",
    "text": "NU0907: Hinnang kondoomidele, kuivõrd need meeldivad seksuaalpartneritele, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0907.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0908.px",
    "text": "NU0908: Hinnang kondoomide põnevusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0908.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0909.px",
    "text": "NU0909: Hinnang kondoomidele, kuivõrd need tekitavad piinlikkust, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0909.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0910.px",
    "text": "NU0910: Hinnang partneriga kondoomidest rääkimise lihtsusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0910.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0911.px",
    "text": "NU0911: Hinnang kondoomide kasutatavusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0911.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0912.px",
    "text": "NU0912: Hinnang kondoomide puhtusele kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0912.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:15:29"
   },
   {
    "id": "NU0913.px",
    "text": "NU0913: Arvamus, kes peaks kondoomi kaasas kandma, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/09Kondoom/NU0913.px",
-   "updated": "2026-03-30T18:49:40"
+   "updated": "2026-12-04T15:18:46"
   },
   {
    "id": "NU1001.px",
    "text": "NU1001: Nõustumine väidetega, mis on seotud olukordadega, kus üheks suhtluspartneriks võib olla HIViga elav inimene, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/10HIVinimesed/NU1001.px",
-   "updated": "2026-03-30T18:49:59"
+   "updated": "2026-12-04T15:25:59"
   },
   {
    "id": "NU1002.px",
    "text": "NU1002: Tolerantne suhtumine HIViga elavatesse inimestesse kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/10HIVinimesed/NU1002.px",
-   "updated": "2026-03-30T18:49:59"
+   "updated": "2026-12-04T15:25:59"
   },
   {
    "id": "NU1101.px",
    "text": "NU1101: Erinevad seksuaalkogemused elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/11Vahekord/NU1101.px",
-   "updated": "2026-03-30T18:50:17"
+   "updated": "2026-12-04T15:32:40"
   },
   {
    "id": "NU1102.px",
    "text": "NU1102: Seksuaalvahekorra kogemine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/11Vahekord/NU1102.px",
-   "updated": "2026-03-30T18:50:17"
+   "updated": "2026-12-04T15:32:58"
   },
   {
    "id": "NU1103.px",
    "text": "NU1103: Vanus esimese seksuaalvahekorra ajal (% elu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/11Vahekord/NU1103.px",
-   "updated": "2026-03-30T18:50:17"
+   "updated": "2026-12-04T15:33:17"
   },
   {
    "id": "NU1104.px",
    "text": "NU1104: Seksuaalvahekordade arv elu jooksul (% elu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/11Vahekord/NU1104.px",
-   "updated": "2026-03-30T18:50:17"
+   "updated": "2026-12-04T15:33:38"
   },
   {
    "id": "NU1105.px",
    "text": "NU1105: Seksuaalvahekorra kogemus viimase 12 kuu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/11Vahekord/NU1105.px",
-   "updated": "2026-03-30T18:50:17"
+   "updated": "2026-12-04T15:33:58"
   },
   {
    "id": "NU1201.px",
    "text": "NU1201: Seksuaalpartnerite arv elu jooksul (% elu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1201.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:22:18"
   },
   {
    "id": "NU1202.px",
    "text": "NU1202: Seksuaalpartnerite arv viimase 12 kuu jooksul (% viimase 12 kuu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1202.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:22:34"
   },
   {
    "id": "NU1203.px",
    "text": "NU1203: Seksuaalvahekord püsipartneriga viimase 12 kuu jooksul (% viimase 12 kuu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1203.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:22:54"
   },
   {
    "id": "NU1204.px",
    "text": "NU1204: Seksuaalvahekord juhupartneriga viimase 12 kuu jooksul (% viimase 12 kuu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1204.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:23:10"
   },
   {
    "id": "NU1205.px",
    "text": "NU1205: Seksuaalpartneri tüüp viimase 12 kuu jooksul (% viimase 12 kuu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1205.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:23:26"
   },
   {
    "id": "NU1206.px",
    "text": "NU1206: Seksuaalvahekord samast soost partneriga elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1206.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:23:44"
   },
   {
    "id": "NU1207.px",
    "text": "NU1207: Seksuaalvahekord partneriga, kes süstib või on kunagi süstinud narkootikume (NSI), elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1207.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:24:03"
   },
   {
    "id": "NU1208.px",
    "text": "NU1208: Seksuaalvahekord partneriga, kellega tutvuti interneti teel või mobiiliäpi vahendusel, elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/12Partnerid/NU1208.px",
-   "updated": "2026-03-30T18:50:38"
+   "updated": "2026-12-04T16:24:19"
   },
   {
    "id": "NU1301.px",
    "text": "NU1301: Kondoomi kasutamine esimese seksuaalvahekorra ajal (% elu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/13Kondoomkasutamine/NU1301.px",
-   "updated": "2026-03-30T18:50:55"
+   "updated": "2026-12-07T09:51:11"
   },
   {
    "id": "NU1302.px",
    "text": "NU1302: Kondoomi kasutamine püsipartneriga vahekorras viimase 12 kuu jooksul (% viimase 12 kuu jooksul püsipartneriga seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/13Kondoomkasutamine/NU1302.px",
-   "updated": "2026-03-30T18:50:55"
+   "updated": "2026-12-07T09:51:31"
   },
   {
    "id": "NU1303.px",
    "text": "NU1303: Kondoomi kasutamine viimasel korral püsipartneriga vahekorras (% viimase 12 kuu jooksul püsipartneriga seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/13Kondoomkasutamine/NU1303.px",
-   "updated": "2026-03-30T18:50:55"
+   "updated": "2026-12-07T09:51:50"
   },
   {
    "id": "NU1304.px",
    "text": "NU1304: Kondoomi kasutamine juhupartneriga vahekorras viimase 12 kuu jooksul (% viimase 12 kuu jooksul juhupartneriga seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/13Kondoomkasutamine/NU1304.px",
-   "updated": "2026-03-30T18:50:55"
+   "updated": "2026-12-07T09:52:06"
   },
   {
    "id": "NU1305.px",
    "text": "NU1305: Kondoomi kasutamine viimasel korral juhupartneriga vahekorras (% viimase 12 kuu jooksul juhupartneriga seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/13Kondoomkasutamine/NU1305.px",
-   "updated": "2026-03-30T18:50:55"
+   "updated": "2026-12-07T09:52:26"
   },
   {
    "id": "NU1306.px",
    "text": "NU1306: Kondoomi kasutamine viimase seksuaalvahekorra ajal (% viimase 12 kuu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/13Kondoomkasutamine/NU1306.px",
-   "updated": "2026-03-30T18:50:55"
+   "updated": "2026-12-07T09:52:43"
   },
   {
    "id": "NU1401.px",
    "text": "NU1401: Noored, kes on pöördunud rasestumisvastase nõuande või vahendi saamiseks spetsialisti poole või mujale (% kõikidest uuringus osalenud noortest), kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/14Rasedushoidumine/NU1401.px",
-   "updated": "2026-03-30T18:51:09"
+   "updated": "2026-12-07T10:04:34"
   },
   {
    "id": "NU1402.px",
    "text": "NU1402: Noored, kes on pöördunud rasestumisvastase nõuande või vahendi saamiseks spetsialisti poole või mujale (% elu jooksul seksuaalvahekorras olnud noortest), kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/14Rasedushoidumine/NU1402.px",
-   "updated": "2026-03-30T18:51:09"
+   "updated": "2026-12-07T10:04:50"
   },
   {
    "id": "NU1403.px",
    "text": "NU1403: Viimase seksuaalvahekorra ajal kasutatud rasestumisest hoidumise meetodite tõhusus (% viimase 12 kuu jooksul seksuaalvahekorras olnud noortest) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/14Rasedushoidumine/NU1403.px",
-   "updated": "2026-03-30T18:51:09"
+   "updated": "2026-12-07T10:05:09"
   },
   {
    "id": "NU1501.px",
    "text": "NU1501: Seksuaalse väärkohtlemise kogemine internetis elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/15Vaarkohtlemine/NU1501.px",
-   "updated": "2026-03-30T18:51:28"
+   "updated": "2026-12-07T10:15:15"
   },
   {
    "id": "NU1502.px",
    "text": "NU1502: Seksuaalse ahistamise kogemine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/15Vaarkohtlemine/NU1502.px",
-   "updated": "2026-03-30T18:51:28"
+   "updated": "2026-12-07T10:15:33"
   },
   {
    "id": "NU1503.px",
    "text": "NU1503: Seksuaalvägivalla kogemine elu jooksul kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/15Vaarkohtlemine/NU1503.px",
-   "updated": "2026-03-30T18:51:28"
+   "updated": "2026-12-07T10:15:52"
   },
   {
    "id": "NU1504.px",
    "text": "NU1504: Seksuaalse väärkohtlemise kogemine elu jooksul (kõik liigid kokku) kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/15Vaarkohtlemine/NU1504.px",
-   "updated": "2026-03-30T18:51:28"
+   "updated": "2026-12-07T10:16:10"
   },
   {
    "id": "NU1601.px",
    "text": "NU1601: Teema &bdquo;Murdeiga ja muutused murdeeas&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1601.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:22:27"
+  },
+  {
+   "id": "NU16015.px",
+   "text": "NU16015: Teema &bdquo;Suguelundid, nende ehitus ja talitus&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU16015.px",
+   "updated": "2026-12-07T11:21:13"
   },
   {
    "id": "NU1602.px",
    "text": "NU1602: Teema &bdquo;Seksuaalsus ja selle tähendus inimese elus&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1602.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:22:49"
   },
   {
    "id": "NU1603.px",
    "text": "NU1603: Teema &bdquo;Seksuaalne areng ja seksuaalkäitumine&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1603.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:23:07"
+  },
+  {
+   "id": "NU16035.px",
+   "text": "NU16035: Teema &bdquo;Seksuaalse enesemääramise vanusepiir seaduse järgi&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU16035.px",
+   "updated": "2026-12-07T11:21:13"
   },
   {
    "id": "NU1604.px",
    "text": "NU1604: Teema &bdquo;Eneserahuldamine (masturbeerimine)&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1604.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:27:39"
   },
   {
    "id": "NU1605.px",
    "text": "NU1605: Teema &bdquo;Seksuaalsusest rõõmu tundmine ja nauding&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1605.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:27:59"
   },
   {
    "id": "NU1606.px",
    "text": "NU1606: Teema &bdquo;Seksuaal- ja lähisuhtevägivald, sh kohtinguvägivald&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1606.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:28:19"
   },
   {
    "id": "NU1607.px",
    "text": "NU1607: Teema &bdquo;Kuidas leida keegi, kellega olla suhtes&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1607.px",
-   "updated": "2026-11-04T11:39:07"
+   "updated": "2026-12-07T11:28:38"
   },
   {
    "id": "NU1608.px",
    "text": "NU1608: Teema &bdquo;Kuidas teha nii, et suhted hästi toimiksid&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1608.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:28:55"
   },
   {
    "id": "NU1609.px",
    "text": "NU1609: Teema &bdquo;Kuidas rääkida partneriga seksist&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1609.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:29:14"
   },
   {
    "id": "NU1610.px",
    "text": "NU1610: Teema &bdquo;Kuidas rääkida partneriga rasestumisvastastest vahenditest&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1610.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:29:32"
   },
   {
    "id": "NU1611.px",
    "text": "NU1611: Teema &bdquo;Rasestumine ja rasedus&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1611.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:29:50"
   },
   {
    "id": "NU1612.px",
    "text": "NU1612: Teema &bdquo;Kuidas hoiduda soovimatust rasedusest&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1612.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:30:09"
   },
   {
    "id": "NU1613.px",
    "text": "NU1613: Teema &bdquo;Kuidas levib HIV&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1613.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:30:33"
   },
   {
    "id": "NU1614.px",
    "text": "NU1614: Teema &bdquo;Kuidas levivad seksuaalsel teel levivad nakkused&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1614.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:30:53"
   },
   {
    "id": "NU1615.px",
    "text": "NU1615: Teema &bdquo;Turvaseksi erinevad meetodid&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1615.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:31:13"
   },
   {
    "id": "NU1616.px",
    "text": "NU1616: Teema &bdquo;Kondoomi kasutamine&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1616.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:31:36"
   },
   {
    "id": "NU1617.px",
    "text": "NU1617: Teema &bdquo;(Kaitsmata) seksuaalvahekorrast keeldumine&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1617.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:31:57"
   },
   {
    "id": "NU1618.px",
    "text": "NU1618: Teema &bdquo;Papilloomiviiruse-/emakakaelavähivastane vaktsineerimine&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1618.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:32:19"
   },
   {
    "id": "NU1619.px",
    "text": "NU1619: Teema &bdquo;Seksuaalõigused ja seksuaalsed erinevused&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1619.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:32:38"
   },
   {
    "id": "NU1620.px",
    "text": "NU1620: Teema &bdquo;Soostereotüübid&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1620.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:33:00"
   },
   {
    "id": "NU1621.px",
    "text": "NU1621: Teema &bdquo;Seksuaalsus meedias&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1621.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:33:21"
   },
   {
    "id": "NU1622.px",
    "text": "NU1622: Teema &bdquo;Pornograafia&rdquo; käsitlemine kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1622.px",
-   "updated": "2026-11-04T13:59:38"
+   "updated": "2026-12-07T11:33:48"
   },
   {
    "id": "NU1623.px",
    "text": "NU1623: Hinnang suhete, seksuaalsuse ja seksuaalelu käsitlusele koolitundides kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1623.px",
-   "updated": "2026-03-30T18:51:49"
+   "updated": "2026-12-07T11:21:13"
   },
   {
    "id": "NU1624.px",
    "text": "NU1624: Hinnang, kui lihtne või keeruline on oma vanematega rääkida suhete, seksuaalsuse ja seksuaaleluga seotud teemadel, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/16Haridus/NU1624.px",
-   "updated": "2026-03-30T18:51:48"
+   "updated": "2026-12-07T11:21:13"
+  },
+  {
+   "id": "NU1701.px",
+   "text": "NU1701: Haigused, mille kohta noored teavad, et neid on võimalik ära hoida inimese papilloomiviiruse (HPV) vastase vaktsineerimisega, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/17HPV/NU1701.px",
+   "updated": "2026-12-07T13:49:48"
+  },
+  {
+   "id": "NU1702.px",
+   "text": "NU1702: Noorte oskus nimetada haiguseid, mida on võimalik ära hoida inimese papilloomiviiruse (HPV) vastase vaktsineerimisega, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/17HPV/NU1702.px",
+   "updated": "2026-12-07T13:49:46"
+  },
+  {
+   "id": "NU1703.px",
+   "text": "NU1703: Noored, kes on vaktsineeritud inimese papilloomiviiruse (HPV) vastu, uuritava poolt raporteeritud andmete alusel, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/17HPV/NU1703.px",
+   "updated": "2026-12-07T13:48:49"
+  },
+  {
+   "id": "NU1704.px",
+   "text": "NU1704: Põhjused, miks ei ole vaktsineeritud inimese papilloomiviiruse (HPV) vastu (% noortest, kes ei ole vaktsineeritud), kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/17HPV/NU1704.px",
+   "updated": "2026-12-07T14:03:27"
+  },
+  {
+   "id": "NU1705.px",
+   "text": "NU1705: Papilloomiviiruse (HPV) vastase vaktsineerimise teemad, mille kohta noored soovivad teavet, kooli liigi, -klassi, vanuse ja valitud taustatunnuste (sugu, rahvus, asulatüüp ja piirkond) järgi",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/14NU/17HPV/NU1705.px",
+   "updated": "2026-12-07T14:15:44"
   },
   {
    "id": "KTU011.px",
