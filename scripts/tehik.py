@@ -58,8 +58,8 @@ def flu_coverage(age_regex=r"^(60-79|80.*)$", age_filter="AgeGroup2"):
     for season, o in res.items():
         o["values"] = {c: round(o["num"][c] / o["den"][c] * 100, 1) for c in o["num"] if o["den"].get(c)}
         den = sum(o["den"].values())
-        o["eesti"] = round((sum(o["num"].values()) + o["unknown"]) / den * 100, 1) if den else None
-        o["eesti_ilma_teadmata"] = round(sum(o["num"].values()) / den * 100, 1) if den else None
+        o["eesti"] = round(sum(o["num"].values()) / den * 100, 1) if den else None  # nagu Power BI tabeli KOKKU
+        o["eesti_ilma_teadmata"] = round((sum(o["num"].values()) + o["unknown"]) / den * 100, 1) if den else None  # siin: koos teadmata elukohaga
         o["ages_used"] = sorted({a for (s, c, a) in best if s == season})
         o["totals"] = [sum(o["num"].values()), o["unknown"], den]
     res["_ages_available"] = ages
@@ -74,7 +74,8 @@ def child_coverage(abbr, age, gender="Total"):
     latest = {}
     for r in rows:
         k = (r["CoverageYear"], r["PatientCounty"])
-        if k not in latest or (r["ModifiedAt"] or "") > (latest[k]["ModifiedAt"] or ""):
+        # mitme kehtiva rea korral võetakse suurim vaktsineeritute arv (nagu TEHIK-u Power BI töölaual)
+        if k not in latest or (r["TotalVaccinationCount"] or 0) > (latest[k]["TotalVaccinationCount"] or 0):
             latest[k] = r
     res = {}
     for (y, c), r in latest.items():
