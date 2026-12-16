@@ -3,7 +3,7 @@ import json, urllib.parse, urllib.request
 from collections import defaultdict
 
 def get(base, params):
-    url = base + "?" + urllib.parse.urlencode(params, safe="(),.+*")
+    url = base + "?" + urllib.parse.urlencode(params, safe="(),.*")
     req = urllib.request.Request(url, headers={"User-Agent": "maakondade-naitajad/1.0", "Accept": "application/json"})
     return json.loads(urllib.request.urlopen(req, timeout=180).read().decode("utf-8"))
 
@@ -29,6 +29,9 @@ try:
             if r["LocationPopulation"]: pops[c][(r["AgeGroup"], r["PopulationYear"])] = r["LocationPopulation"]
         maxsum = defaultdict(int)
         for (c, a, py), v in maxtot.items(): maxsum[c] += v
+        out.setdefault("maxtot_detail_" + season, {})
+        for (c, a, py), v in maxtot.items():
+            if c in ("Pärnu maakond", "Rapla maakond", "Harju maakond", "Ida-Viru maakond", "UNKNOWN"): out["maxtot_detail_" + season][f"{c}|{a}|{py}"] = v
         res = {}
         for c in sorted(daily):
             pyears = sorted({py for (a, py) in pops[c]})
@@ -43,6 +46,11 @@ try:
     out["abbr"] = get(VB + "opendata_vaccination_vaccine_abbr_description", {"select": "VaccineAbbreviation,TargetDiseaseCode,AgeGroup,Gender,OpendataVaccinationVaccineAbbrPopulationLocationCoverage,VaccineAbbreviationsDescriptionEst", "Valid": "eq.true"})
 except Exception as e:
     out["abbr_error"] = str(e)[:500]
+try:
+    out["cov_head"] = get(VB + "opendata_vaccination_vaccine_abbr_population_location_coverage", {"limit": 5})
+    out["cov_head_parnu"] = get(VB + "opendata_vaccination_vaccine_abbr_population_location_coverage", {"limit": 400, "PatientCounty": "eq.Pärnu maakond", "order": "CoverageYear.desc"})
+except Exception as e:
+    out["cov_head_error"] = str(e)[:500]
 try:
     rows = all_rows(VB + "opendata_vaccination_vaccine_abbr_population_location_coverage", {"Valid": "eq.true", "AgeGroup": "in.(2,14)", "CoverageYear": "in.(2022,2025)",
                     "select": "VaccineAbbreviation,TargetDiseaseCode,AgeGroup,Gender,InScheduler,PatientCounty,LocationLevel,PatientCommune,TotalVaccinationCount,LocationPopulation,CoverageYear"})
