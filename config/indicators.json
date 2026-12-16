@@ -489,26 +489,50 @@
    "group": "Vaktsineerimine",
    "name": "2-aastaste MMR-vaktsineerimise hõlmatus",
    "unit": "%",
-   "source": "tai",
-   "table": "NH11",
-   "trend_years": 4,
-   "select": {
-    "haigus": "leetrid"
-   },
-   "higher_is_better": true
+   "source": "tehik_cov",
+   "abbr": "MMR1",
+   "age": "2a",
+   "compare_to": "2022",
+   "higher_is_better": true,
+   "note": "leetrid, mumps, punetised; TEHIK avaandmed"
   },
   {
    "id": "vakts_dtap",
    "group": "Vaktsineerimine",
-   "name": "2-aastaste difteeria-teetanuse vaktsineerimise hõlmatus",
+   "name": "2-aastaste liitvaktsiini (DTaP-IPV-Hib-HepB) hõlmatus",
    "unit": "%",
-   "source": "tai",
-   "table": "NH11",
-   "trend_years": 4,
-   "select": {
-    "haigus": "difteeria"
-   },
-   "higher_is_better": true
+   "source": "tehik_cov",
+   "abbr": "DTaP-IPV-Hib-HepB3",
+   "age": "2a",
+   "compare_to": "2022",
+   "higher_is_better": true,
+   "note": "difteeria, teetanus, läkaköha, poliomüeliit, Hib, B-hepatiit; TEHIK avaandmed"
+  },
+  {
+   "id": "vakts_hpv_t",
+   "group": "Vaktsineerimine",
+   "name": "14-aastaste tüdrukute HPV-vaktsineerimise hõlmatus",
+   "unit": "%",
+   "source": "tehik_cov",
+   "abbr": "HPV1",
+   "age": "14a",
+   "gender": "Female",
+   "compare_to": "2022",
+   "higher_is_better": true,
+   "note": "TEHIK avaandmed"
+  },
+  {
+   "id": "vakts_hpv_p",
+   "group": "Vaktsineerimine",
+   "name": "14-aastaste poiste HPV-vaktsineerimise hõlmatus",
+   "unit": "%",
+   "source": "tehik_cov",
+   "abbr": "HPV1",
+   "age": "14a",
+   "gender": "Male",
+   "compare_to": "2022",
+   "higher_is_better": true,
+   "note": "TEHIK avaandmed"
   },
   {
    "id": "gripp60_hooaeg",
@@ -516,13 +540,10 @@
    "name": "60+ gripivaktsineerimise hõlmatus (viimane lõppenud hooaeg)",
    "unit": "%",
    "source": "tehik_flu",
-   "season": "previous",
-   "ages": [
-    "60-79",
-    "80+"
-   ],
    "higher_is_better": true,
-   "note": "TEHIK avaandmed; võrdlus eelmise hooajaga"
+   "note": "60–79 + 80+; TEHIK avaandmed; võrdlus hooajaga 2022/2023",
+   "period": "previous",
+   "compare_to": "2022/2023"
   },
   {
    "id": "gripp60_jooksev",
@@ -530,13 +551,9 @@
    "name": "60+ gripivaktsineerimise hõlmatus (käimasolev hooaeg)",
    "unit": "%",
    "source": "tehik_flu",
-   "season": "current",
-   "ages": [
-    "60-79",
-    "80+"
-   ],
    "higher_is_better": true,
-   "note": "TEHIK avaandmed; hooaeg on pooleli"
+   "note": "60–79 + 80+; TEHIK avaandmed; hooaeg on pooleli",
+   "period": "current"
   },
   {
    "id": "kuriteod_koik",

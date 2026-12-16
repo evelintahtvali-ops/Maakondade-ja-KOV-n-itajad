@@ -171,28 +171,44 @@ def main():
                 print(f"OK  {ind['id']}: {last}, {len(values)} maakonda, Eesti={eesti}")
                 log.append(entry)
                 continue
-            if ind["source"] == "tehik_flu":
-                res = tehik.flu_coverage(ind.get("age_filter", "AgeGroup2"), tuple(ind.get("ages", ["60-79", "80+"])))
-                seasons = sorted(res)
-                entry["seasons"] = {k: {"date": v["date"], "eesti": v["eesti"], "n": len(v["values"]), "sample": dict(list(v["values"].items())[:3])} for k, v in res.items()}
-                idx = -1 if ind.get("season", "current") == "current" else -2
-                season = seasons[idx]
-                cur = res[season]
+            if ind["source"] in ("tehik_flu", "tehik_cov"):
+                if ind["source"] == "tehik_flu":
+                    res = tehik.flu_coverage(ind.get("age_regex", r"^(60-79|80.*)$"))
+                    entry["ages_available"] = res.pop("_ages_available")
+                    src_url = "https://teabekeskus.tehik.ee/et/avaandmed/gripp"
+                else:
+                    res = tehik.child_coverage(ind["abbr"], ind["age"], ind.get("gender", "Total"))
+                    src_url = "https://teabekeskus.tehik.ee/et/avaandmed/vaktsineerimine"
+                keys = sorted(k for k in res if res[k]["values"])
+                entry["periods"] = {k: {"eesti": res[k]["eesti"], "eesti_ilma_teadmata": res[k]["eesti_ilma_teadmata"], "n": len(res[k]["values"]),
+                                        "parnu": [res[k]["num"].get("Pärnu maakond"), res[k]["den"].get("Pärnu maakond"), res[k]["values"].get("Pärnu maakond")],
+                                        "ages": res[k].get("ages_used"), "date": res[k].get("date")} for k in keys}
+                if ind["source"] == "tehik_cov":
+                    import datetime
+                    keys = [k for k in keys if int(k) < datetime.date.today().year] or keys  # ainult lõppenud aastad
+                pick = ind.get("period", "last")
+                if pick == "current":
+                    cur_key = keys[-1]
+                elif pick == "previous":
+                    cur_key = keys[-2]
+                else:
+                    cur_key = keys[-1]
+                cur = res[cur_key]
                 values = {clean(k): v for k, v in cur["values"].items() if level_of(k) == "maakond"}
                 if not values:
                     raise RuntimeError(f"Maakondi ei leitud: {list(cur['values'])[:5]}")
                 base = {k: ind[k] for k in ("id", "group", "name", "unit", "higher_is_better")}
-                rec = {**base, "year": f"{season}" + (f" seis {cur['date']}" if idx == -1 else ""), "source": "tehik",
-                       "source_url": "https://teabekeskus.tehik.ee/et/avaandmed/gripp/", "table": "TEHIK avaandmed", "eesti": cur["eesti"], "values": values}
+                label = cur_key + (f" seis {cur['date']}" if pick == "current" and cur.get("date") else "")
+                rec = {**base, "year": label, "source": "tehik", "source_url": src_url, "table": "TEHIK avaandmed", "eesti": cur["eesti"], "values": values}
                 if ind.get("note"):
                     rec["note"] = ind["note"]
-                if idx == -2 and len(seasons) >= 3:
-                    ps = seasons[idx - 1]
-                    pv = res[ps]
-                    rec["prev"] = {"year": ps, "eesti": pv["eesti"], "values": {clean(k): v for k, v in pv["values"].items() if clean(k) in values}}
+                base_key = ind.get("compare_to")
+                if base_key and base_key in res and base_key != cur_key:
+                    pv = res[base_key]
+                    rec["prev"] = {"year": base_key, "eesti": pv["eesti"], "values": {clean(k): v for k, v in pv["values"].items() if clean(k) in values}}
                 out["indicators"].append(rec)
-                entry.update(ok=True, year=rec["year"], n_areas=len(values), eesti=cur["eesti"])
-                print(f"OK  {ind['id']}: {rec['year']}, {len(values)} maakonda, Eesti={cur['eesti']}")
+                entry.update(ok=True, year=label, n_areas=len(values), eesti=cur["eesti"])
+                print(f"OK  {ind['id']}: {label}, {len(values)} maakonda, Eesti={cur['eesti']}")
                 log.append(entry)
                 continue
             url = resolve_table(ind, catalog)

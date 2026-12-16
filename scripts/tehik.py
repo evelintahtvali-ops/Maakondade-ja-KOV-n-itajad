@@ -1,53 +1,91 @@
-"""TEHIK avaandmed (PostgREST): gripi vastu vaktsineerimise hõlmatus maakonna ja vanuserühma järgi."""
+"""TEHIK avaandmed (PostgREST): gripi ja laste vaktsineerimise hõlmatus maakonniti.
+Arvutus vastab TEHIK-u juhendile: hõlmatus = 100 * SUM(vaktsineeritud) / SUM(rahvaarv)."""
 import json
+import re
 import urllib.parse
 import urllib.request
 
 FLU = "https://rest-avaandmed.tehik.ee/flu/opendata_flu_vaccination_location_agegroup"
+COV = "https://rest-avaandmed.tehik.ee/vaccination/opendata_vaccination_vaccine_abbr_population_location_coverage"
 
 
-def _get(params):
-    url = FLU + "?" + urllib.parse.urlencode(params, safe="(),.+*")
+def _get(base, params):
+    # NB: "+" peab olema kodeeritud (%2B), muidu loeb server selle tühikuks
+    url = base + "?" + urllib.parse.urlencode(params, safe="(),.*")
     req = urllib.request.Request(url, headers={"User-Agent": "maakondade-naitajad/1.0", "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=180) as r:
         return json.loads(r.read().decode("utf-8"))
 
 
-def flu_rows(age_filter, ages):
-    rows, off, step = [], 0, 10000
+def _all(base, params, step=10000):
+    rows, off = [], 0
     while True:
-        part = _get({
-            "select": "VaccinationSeason,StatisticsDate,PatientCounty,AgeGroup,TotalCount,LocationPopulation",
-            "Valid": "eq.true", "LocationLevel": "eq.County", "AgeGroupFilter": f"eq.{age_filter}",
-            "AgeGroup": "in.(" + ",".join(ages) + ")", "order": "StatisticsDate.asc", "limit": step, "offset": off})
+        part = _get(base, {**params, "limit": step, "offset": off})
         rows += part
         if len(part) < step:
             return rows
         off += step
 
 
-def flu_coverage(age_filter="AgeGroup2", ages=("60-79", "80+")):
-    """Tagastab {hooaeg: {"date": viimane kuupäev, "values": {maakond: %}, "eesti": %}}."""
-    rows = flu_rows(age_filter, ages)
-    best = {}  # (hooaeg, maakond, vanus) -> rida suurima TotalCount'iga
-    last_date = {}
+def flu_coverage(age_regex=r"^(60-79|80.*)$", age_filter="AgeGroup2"):
+    """{hooaeg: {"date", "values": {maakond: %}, "eesti": %, "num": {..}, "den": {..}}}"""
+    rows = _all(FLU, {"select": "VaccinationSeason,StatisticsDate,PatientCounty,AgeGroup,TotalCount,LocationPopulation",
+                      "Valid": "eq.true", "LocationLevel": "eq.County", "AgeGroupFilter": f"eq.{age_filter}"})
+    ages = sorted({r["AgeGroup"] for r in rows})
+    rx = re.compile(age_regex)
+    best = {}
     for r in rows:
+        if not rx.match(str(r["AgeGroup"])):
+            continue
         k = (r["VaccinationSeason"], r["PatientCounty"], r["AgeGroup"])
-        if k not in best or (r["TotalCount"] or 0) >= (best[k]["TotalCount"] or 0):
+        b = best.get(k)
+        # hooaja viimane seis: suurim kumulatiivne arv; rahvaarv viimaselt kuupäevalt
+        if b is None or (r["StatisticsDate"] or "") >= (b["StatisticsDate"] or ""):
+            if b is not None:
+                r = {**r, "TotalCount": max(r["TotalCount"] or 0, b["TotalCount"] or 0)}
             best[k] = r
-        s = r["VaccinationSeason"]
-        last_date[s] = max(last_date.get(s, ""), r["StatisticsDate"] or "")
-    out = {}
-    for (season, county, _age), r in best.items():
-        o = out.setdefault(season, {"num": {}, "den": {}, "num_all": 0})
-        o["num_all"] += r["TotalCount"] or 0
-        if county and r["LocationPopulation"]:
-            o["num"][county] = o["num"].get(county, 0) + (r["TotalCount"] or 0)
-            o["den"][county] = o["den"].get(county, 0) + r["LocationPopulation"]
+        else:
+            b["TotalCount"] = max(b["TotalCount"] or 0, r["TotalCount"] or 0)
     res = {}
-    for season, o in out.items():
-        vals = {c: round(o["num"][c] / o["den"][c] * 100, 1) for c in o["den"]}
+    for (season, county, _a), r in best.items():
+        o = res.setdefault(season, {"num": {}, "den": {}, "unknown": 0, "date": ""})
+        o["date"] = max(o["date"], (r["StatisticsDate"] or "")[:10])
+        if not county:
+            o["unknown"] += r["TotalCount"] or 0
+            continue
+        o["num"][county] = o["num"].get(county, 0) + (r["TotalCount"] or 0)
+        o["den"][county] = o["den"].get(county, 0) + (r["LocationPopulation"] or 0)
+    for season, o in res.items():
+        o["values"] = {c: round(o["num"][c] / o["den"][c] * 100, 1) for c in o["num"] if o["den"].get(c)}
         den = sum(o["den"].values())
-        res[season] = {"date": last_date.get(season, "")[:10], "values": vals, "eesti": round(o["num_all"] / den * 100, 1) if den else None,
-                       "n_rows": sum(1 for k in best if k[0] == season)}
+        o["eesti"] = round((sum(o["num"].values()) + o["unknown"]) / den * 100, 1) if den else None
+        o["eesti_ilma_teadmata"] = round(sum(o["num"].values()) / den * 100, 1) if den else None
+        o["ages_used"] = sorted({a for (s, c, a) in best if s == season})
+    res["_ages_available"] = ages
+    return res
+
+
+def child_coverage(abbr, age, gender="Total"):
+    """{aasta: {"values": {maakond: %}, "eesti": %, "num", "den"}} – ainult kehtivad (Valid=true) maakonnaread."""
+    rows = _all(COV, {"select": "Id,VaccineAbbreviation,AgeGroup,Gender,PatientCounty,TotalVaccinationCount,LocationPopulation,CoverageYear,ModifiedAt",
+                      "Valid": "eq.true", "LocationLevel": "eq.County", "VaccineAbbreviation": f"eq.{abbr}",
+                      "AgeGroup": f"eq.{age}", "Gender": f"eq.{gender}"})
+    latest = {}
+    for r in rows:
+        k = (r["CoverageYear"], r["PatientCounty"])
+        if k not in latest or (r["ModifiedAt"] or "") > (latest[k]["ModifiedAt"] or ""):
+            latest[k] = r
+    res = {}
+    for (y, c), r in latest.items():
+        o = res.setdefault(str(y), {"num": {}, "den": {}, "unknown": 0})
+        if not c or c == "Unknown":
+            o["unknown"] += r["TotalVaccinationCount"] or 0
+            continue
+        o["num"][c] = r["TotalVaccinationCount"] or 0
+        o["den"][c] = r["LocationPopulation"] or 0
+    for y, o in res.items():
+        o["values"] = {c: round(o["num"][c] / o["den"][c] * 100, 1) for c in o["num"] if o["den"].get(c)}
+        den = sum(o["den"].values())
+        o["eesti"] = round((sum(o["num"].values()) + o["unknown"]) / den * 100, 1) if den else None
+        o["eesti_ilma_teadmata"] = round(sum(o["num"].values()) / den * 100, 1) if den else None
     return res
