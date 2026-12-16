@@ -29,7 +29,7 @@ def _all(base, params, step=10000):
 
 def flu_coverage(age_regex=r"^(60-79|80.*)$", age_filter="AgeGroup2"):
     """{hooaeg: {"date", "values": {maakond: %}, "eesti": %, "num": {..}, "den": {..}}}"""
-    rows = _all(FLU, {"select": "VaccinationSeason,StatisticsDate,PatientCounty,AgeGroup,TotalCount,LocationPopulation",
+    rows = _all(FLU, {"select": "Id,VaccinationSeason,StatisticsDate,PatientCounty,AgeGroup,TotalCount,LocationPopulation", "order": "Id.asc",
                       "Valid": "eq.true", "LocationLevel": "eq.County", "AgeGroupFilter": f"eq.{age_filter}"})
     ages = sorted({r["AgeGroup"] for r in rows})
     rx = re.compile(age_regex)
@@ -61,13 +61,14 @@ def flu_coverage(age_regex=r"^(60-79|80.*)$", age_filter="AgeGroup2"):
         o["eesti"] = round((sum(o["num"].values()) + o["unknown"]) / den * 100, 1) if den else None
         o["eesti_ilma_teadmata"] = round(sum(o["num"].values()) / den * 100, 1) if den else None
         o["ages_used"] = sorted({a for (s, c, a) in best if s == season})
+        o["totals"] = [sum(o["num"].values()), o["unknown"], den]
     res["_ages_available"] = ages
     return res
 
 
 def child_coverage(abbr, age, gender="Total"):
     """{aasta: {"values": {maakond: %}, "eesti": %, "num", "den"}} – ainult kehtivad (Valid=true) maakonnaread."""
-    rows = _all(COV, {"select": "Id,VaccineAbbreviation,AgeGroup,Gender,PatientCounty,TotalVaccinationCount,LocationPopulation,CoverageYear,ModifiedAt",
+    rows = _all(COV, {"select": "Id,VaccineAbbreviation,AgeGroup,Gender,PatientCounty,TotalVaccinationCount,LocationPopulation,CoverageYear,ModifiedAt", "order": "Id.asc",
                       "Valid": "eq.true", "LocationLevel": "eq.County", "VaccineAbbreviation": f"eq.{abbr}",
                       "AgeGroup": f"eq.{age}", "Gender": f"eq.{gender}"})
     latest = {}
@@ -88,4 +89,5 @@ def child_coverage(abbr, age, gender="Total"):
         den = sum(o["den"].values())
         o["eesti"] = round((sum(o["num"].values()) + o["unknown"]) / den * 100, 1) if den else None
         o["eesti_ilma_teadmata"] = round(sum(o["num"].values()) / den * 100, 1) if den else None
+        o["totals"] = [sum(o["num"].values()), o["unknown"], den]
     return res

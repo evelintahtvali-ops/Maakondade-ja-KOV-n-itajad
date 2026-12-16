@@ -182,7 +182,7 @@ def main():
                 keys = sorted(k for k in res if res[k]["values"])
                 entry["periods"] = {k: {"eesti": res[k]["eesti"], "eesti_ilma_teadmata": res[k]["eesti_ilma_teadmata"], "n": len(res[k]["values"]),
                                         "parnu": [res[k]["num"].get("Pärnu maakond"), res[k]["den"].get("Pärnu maakond"), res[k]["values"].get("Pärnu maakond")],
-                                        "ages": res[k].get("ages_used"), "date": res[k].get("date")} for k in keys}
+                                        "ages": res[k].get("ages_used"), "date": res[k].get("date"), "totals": res[k].get("totals")} for k in keys}
                 if ind["source"] == "tehik_cov":
                     import datetime
                     keys = [k for k in keys if int(k) < datetime.date.today().year] or keys  # ainult lõppenud aastad

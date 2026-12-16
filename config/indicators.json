@@ -530,9 +530,9 @@
    "abbr": "HPV1",
    "age": "14a",
    "gender": "Male",
-   "compare_to": "2022",
+   "compare_to": "2024",
    "higher_is_better": true,
-   "note": "TEHIK avaandmed"
+   "note": "poiste HPV-vaktsineerimine algas 2024; TEHIK avaandmed"
   },
   {
    "id": "gripp60_hooaeg",
