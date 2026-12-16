@@ -1,45 +1,56 @@
-"""Abiskript: salvestab kandidaattabelite muutujad ja väärtused (data/probe.json)."""
-import json, sys, time
-sys.path.insert(0, "scripts")
-from pxweb import meta, get
+"""Abiskript: TEHIK vaktsineerimise andmete arvutusvariandid (data/probe.json)."""
+import json, urllib.parse, urllib.request
+from collections import defaultdict
 
-TAI = "https://statistika.tai.ee/api/v1/et/Andmebaas/"
-STAT = "https://andmed.stat.ee/api/v1/et/stat/"
-cat = {t["id"].split(".")[0].upper(): t["url"] for t in json.load(open("data/catalog.json"))["tai"]}
-tai_ids = ["KU121", "PTU700", "SD23", "SD35", "SD40", "EH04", "PK40", "NH11", "NH10", "COSI02", "PO03", "PO02", "VIG14", "SD29", "UP03", "LO01"]
-stat_ids = ["LES85", "PA119", "PA107", "PA117", "UA07", "SK410", "THV21", "THV23", "SK154", "RV063U", "UA16", "RV49U", "RV112U"]
-out = {"tables": {}, "search": {}}
-for tid in tai_ids + stat_ids:
-    url = cat.get(tid) if tid in tai_ids else STAT + tid
-    try:
-        m = meta(url)
-        out["tables"][tid] = {"url": url, "title": m.get("title"),
-            "variables": [{"code": v["code"], "text": v["text"], "time": v.get("time", False),
-                           "values": v.get("valueTexts", v["values"])[:400]} for v in m["variables"]]}
-    except Exception as e:
-        out["tables"][tid] = {"url": url, "error": str(e)[:300]}
-    time.sleep(0.3)
-import urllib.parse
-for q in ["kuriteod", "registreeritud kuriteod", "kuritegevus"]:
-    try:
-        out["search"][q] = [(t["id"], t["title"]) for t in get(STAT + "?query=" + urllib.parse.quote(q))][:30]
-    except Exception as e:
-        out["search"][q] = str(e)[:200]
-import re, urllib.request
-for u in ["https://statistika.justdigi.ee/kuritegevuse-statistika/uldine-statistika/kuriteod-10-000-inimese-kohta-maakondades",
-          "https://statistika.justdigi.ee/robots.txt"]:
-    try:
-        req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
-        html = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
-        out.setdefault("justdigi", {})[u] = {"len": len(html), "urls": sorted(set(re.findall(r'(?:src|href|url|fetch\()\s*[=:(]?\s*["\']([^"\']+)', html)))[:200],
-                                             "api": sorted(set(re.findall(r'["\'](/[^"\']*(?:api|data|json|csv)[^"\']*)["\']', html, re.I)))[:100], "head": html[:3000]}
-    except Exception as e:
-        out.setdefault("justdigi", {})[u] = str(e)[:300]
+def get(base, params):
+    url = base + "?" + urllib.parse.urlencode(params, safe="(),.+*")
+    req = urllib.request.Request(url, headers={"User-Agent": "maakondade-naitajad/1.0", "Accept": "application/json"})
+    return json.loads(urllib.request.urlopen(req, timeout=180).read().decode("utf-8"))
+
+def all_rows(base, params, step=10000):
+    out, off = [], 0
+    while True:
+        part = get(base, {**params, "limit": step, "offset": off}); out += part
+        if len(part) < step: return out
+        off += step
+
+out = {}
+FLU = "https://rest-avaandmed.tehik.ee/flu/opendata_flu_vaccination_location_agegroup"
 try:
-    import justdigi
-    u, rows = justdigi.page_csv("/kuritegevuse-statistika/uldine-statistika/kuriteod-10-000-inimese-kohta-maakondades")
-    out["justdigi_csv"] = {"url": u, "n": len(rows), "rows": rows[:40]}
+    for season in ["2025/2026", "2022/2023"]:
+        rows = all_rows(FLU, {"Valid": "eq.true", "LocationLevel": "eq.County", "VaccinationSeason": f"eq.{season}", "AgeGroupFilter": "eq.AgeGroup2", "AgeGroup": "in.(60-79,80+)",
+                              "select": "StatisticsDate,StatisticsYear,PopulationYear,PatientCounty,AgeGroup,DailyCount,TotalCount,LocationPopulation"})
+        daily = defaultdict(int); maxtot = {}; pops = defaultdict(dict)
+        for r in rows:
+            c = r["PatientCounty"] or "UNKNOWN"
+            daily[c] += r["DailyCount"] or 0
+            k = (c, r["AgeGroup"], r["PopulationYear"])
+            maxtot[k] = max(maxtot.get(k, 0), r["TotalCount"] or 0)
+            if r["LocationPopulation"]: pops[c][(r["AgeGroup"], r["PopulationYear"])] = r["LocationPopulation"]
+        maxsum = defaultdict(int)
+        for (c, a, py), v in maxtot.items(): maxsum[c] += v
+        res = {}
+        for c in sorted(daily):
+            pyears = sorted({py for (a, py) in pops[c]})
+            pop_by_year = {py: sum(v for (a, y), v in pops[c].items() if y == py) for py in pyears}
+            res[c] = {"daily_sum": daily[c], "maxtot_sum": maxsum[c], "pop": pop_by_year}
+        out["flu_" + season] = {"n_rows": len(rows), "years": sorted({(r["StatisticsYear"], r["PopulationYear"]) for r in rows}, key=str)[:10], "sample": rows[:3], "counties": res}
 except Exception as e:
-    out["justdigi_csv"] = str(e)[:300]
+    out["flu_error"] = str(e)[:500]
+
+VB = "https://rest-avaandmed.tehik.ee/vaccination/"
+try:
+    out["abbr"] = get(VB + "opendata_vaccination_vaccine_abbr_description", {"select": "VaccineAbbreviation,TargetDiseaseCode,AgeGroup,Gender,OpendataVaccinationVaccineAbbrPopulationLocationCoverage,VaccineAbbreviationsDescriptionEst", "Valid": "eq.true"})
+except Exception as e:
+    out["abbr_error"] = str(e)[:500]
+try:
+    rows = all_rows(VB + "opendata_vaccination_vaccine_abbr_population_location_coverage", {"Valid": "eq.true", "AgeGroup": "in.(2,14)", "CoverageYear": "in.(2022,2025)",
+                    "select": "VaccineAbbreviation,TargetDiseaseCode,AgeGroup,Gender,InScheduler,PatientCounty,LocationLevel,PatientCommune,TotalVaccinationCount,LocationPopulation,CoverageYear"})
+    out["cov_n"] = len(rows)
+    out["cov_parnu"] = [r for r in rows if r["PatientCounty"] == "Pärnu maakond"]
+    out["cov_abbrs"] = sorted({(r["VaccineAbbreviation"], r["AgeGroup"], r["Gender"], r["InScheduler"], r["TargetDiseaseCode"]) for r in rows})
+    out["cov_counties"] = sorted({str(r["PatientCounty"]) for r in rows})
+except Exception as e:
+    out["cov_error"] = str(e)[:500]
 json.dump(out, open("data/probe.json", "w"), ensure_ascii=False, indent=1)
-print("ok", len(out["tables"]))
+print("ok")
