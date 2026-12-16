@@ -2212,14 +2212,14 @@
     "ages": null,
     "date": null,
     "totals": [
-     11243,
+     11251,
      0,
      13885
     ]
    },
    "2023": {
-    "eesti": 83.0,
-    "eesti_ilma_teadmata": 83.0,
+    "eesti": 83.1,
+    "eesti_ilma_teadmata": 83.1,
     "n": 15,
     "parnu": [
      682,
@@ -2229,7 +2229,7 @@
     "ages": null,
     "date": null,
     "totals": [
-     11586,
+     11596,
      0,
      13955
     ]
@@ -2246,14 +2246,14 @@
     "ages": null,
     "date": null,
     "totals": [
-     10031,
+     10037,
      0,
      12042
     ]
    },
    "2025": {
-    "eesti": 82.7,
-    "eesti_ilma_teadmata": 82.7,
+    "eesti": 82.8,
+    "eesti_ilma_teadmata": 82.8,
     "n": 15,
     "parnu": [
      547,
@@ -2263,7 +2263,7 @@
     "ages": null,
     "date": null,
     "totals": [
-     9165,
+     9167,
      0,
      11077
     ]
@@ -2271,66 +2271,66 @@
   },
   "year": "2025",
   "n_areas": 15,
-  "eesti": 82.7
+  "eesti": 82.8
  },
  {
   "id": "vakts_dtap",
   "ok": true,
   "periods": {
    "2022": {
-    "eesti": 75.2,
-    "eesti_ilma_teadmata": 75.2,
+    "eesti": 76.0,
+    "eesti_ilma_teadmata": 76.0,
     "n": 15,
     "parnu": [
-     674,
+     681,
      830,
-     81.2
+     82.0
     ],
     "ages": null,
     "date": null,
     "totals": [
-     10442,
+     10547,
      0,
      13885
     ]
    },
    "2023": {
-    "eesti": 81.5,
-    "eesti_ilma_teadmata": 81.5,
+    "eesti": 81.9,
+    "eesti_ilma_teadmata": 81.9,
     "n": 15,
     "parnu": [
-     673,
+     678,
      847,
-     79.5
+     80.0
     ],
     "ages": null,
     "date": null,
     "totals": [
-     11371,
+     11423,
      0,
      13955
     ]
    },
    "2024": {
-    "eesti": 83.1,
-    "eesti_ilma_teadmata": 83.1,
+    "eesti": 83.2,
+    "eesti_ilma_teadmata": 83.2,
     "n": 15,
     "parnu": [
-     636,
+     638,
      767,
-     82.9
+     83.2
     ],
     "ages": null,
     "date": null,
     "totals": [
-     10004,
+     10019,
      0,
      12042
     ]
    },
    "2025": {
-    "eesti": 82.0,
-    "eesti_ilma_teadmata": 82.0,
+    "eesti": 82.3,
+    "eesti_ilma_teadmata": 82.3,
     "n": 15,
     "parnu": [
      550,
@@ -2340,7 +2340,7 @@
     "ages": null,
     "date": null,
     "totals": [
-     9085,
+     9113,
      0,
      11077
     ]
@@ -2348,7 +2348,7 @@
   },
   "year": "2025",
   "n_areas": 15,
-  "eesti": 82.0
+  "eesti": 82.3
  },
  {
   "id": "vakts_hpv_t",
@@ -2517,8 +2517,8 @@
   ],
   "periods": {
    "2022/2023": {
-    "eesti": 26.5,
-    "eesti_ilma_teadmata": 26.4,
+    "eesti": 26.4,
+    "eesti_ilma_teadmata": 26.5,
     "n": 15,
     "parnu": [
      6739,
@@ -2537,8 +2537,8 @@
     ]
    },
    "2023/2024": {
-    "eesti": 26.6,
-    "eesti_ilma_teadmata": 26.5,
+    "eesti": 26.5,
+    "eesti_ilma_teadmata": 26.6,
     "n": 15,
     "parnu": [
      6800,
@@ -2577,8 +2577,8 @@
     ]
    },
    "2025/2026": {
-    "eesti": 27.3,
-    "eesti_ilma_teadmata": 27.2,
+    "eesti": 27.2,
+    "eesti_ilma_teadmata": 27.3,
     "n": 15,
     "parnu": [
      7030,
@@ -2597,8 +2597,8 @@
     ]
    },
    "2026/2027": {
-    "eesti": 19.6,
-    "eesti_ilma_teadmata": 19.5,
+    "eesti": 19.5,
+    "eesti_ilma_teadmata": 19.6,
     "n": 15,
     "parnu": [
      5091,
@@ -2619,7 +2619,7 @@
   },
   "year": "2025/2026",
   "n_areas": 15,
-  "eesti": 27.3
+  "eesti": 27.2
  },
  {
   "id": "gripp60_jooksev",
@@ -2634,8 +2634,8 @@
   ],
   "periods": {
    "2022/2023": {
-    "eesti": 26.5,
-    "eesti_ilma_teadmata": 26.4,
+    "eesti": 26.4,
+    "eesti_ilma_teadmata": 26.5,
     "n": 15,
     "parnu": [
      6739,
@@ -2654,8 +2654,8 @@
     ]
    },
    "2023/2024": {
-    "eesti": 26.6,
-    "eesti_ilma_teadmata": 26.5,
+    "eesti": 26.5,
+    "eesti_ilma_teadmata": 26.6,
     "n": 15,
     "parnu": [
      6800,
@@ -2694,8 +2694,8 @@
     ]
    },
    "2025/2026": {
-    "eesti": 27.3,
-    "eesti_ilma_teadmata": 27.2,
+    "eesti": 27.2,
+    "eesti_ilma_teadmata": 27.3,
     "n": 15,
     "parnu": [
      7030,
@@ -2714,8 +2714,8 @@
     ]
    },
    "2026/2027": {
-    "eesti": 19.6,
-    "eesti_ilma_teadmata": 19.5,
+    "eesti": 19.5,
+    "eesti_ilma_teadmata": 19.6,
     "n": 15,
     "parnu": [
      5091,
@@ -2736,7 +2736,7 @@
   },
   "year": "2026/2027 seis 2026-12-14",
   "n_areas": 15,
-  "eesti": 19.6
+  "eesti": 19.5
  },
  {
   "id": "kuriteod_koik",
