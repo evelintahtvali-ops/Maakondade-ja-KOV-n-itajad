@@ -2199,228 +2199,414 @@
  {
   "id": "vakts_mmr",
   "ok": true,
-  "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/02Nakkushaigused/NH11.px",
-  "title": "NH11: 2-aastaste laste immuniseerimisega hõlmatus haiguse ja maakonna järgi (%)",
-  "variables": [
-   {
-    "code": "Aasta",
-    "text": "Aasta",
-    "n": 24,
-    "sample": [
-     "2002",
-     "2003",
-     "2004",
-     "2005",
-     "2006",
-     "2007",
-     "2008",
-     "2009"
-    ]
+  "periods": {
+   "2022": {
+    "eesti": 80.6,
+    "eesti_ilma_teadmata": 80.6,
+    "n": 15,
+    "parnu": [
+     703,
+     830,
+     84.7
+    ],
+    "ages": null,
+    "date": null
    },
-   {
-    "code": "Maakond",
-    "text": "Maakond",
-    "n": 19,
-    "sample": [
-     "Eesti kokku",
-     "Harju maakond*",
-     "Tallinn",
-     "Hiiu maakond",
-     "Ida-Viru maakond*",
-     "Narva linn",
-     "Jõgeva maakond",
-     "Järva maakond"
-    ]
+   "2023": {
+    "eesti": 83.0,
+    "eesti_ilma_teadmata": 83.0,
+    "n": 15,
+    "parnu": [
+     682,
+     847,
+     80.5
+    ],
+    "ages": null,
+    "date": null
    },
-   {
-    "code": "Haigus",
-    "text": "Haigus",
-    "n": 6,
-    "sample": [
-     "Difteeria ja teetanus",
-     "Läkaköha",
-     "Poliomüeliit",
-     "Leetrid, mumps, punetised",
-     "B-hepatiit",
-     "Haemophilus influenzae tüüp B (Hib)"
-    ]
+   "2024": {
+    "eesti": 83.3,
+    "eesti_ilma_teadmata": 83.3,
+    "n": 15,
+    "parnu": [
+     647,
+     767,
+     84.4
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2025": {
+    "eesti": 82.7,
+    "eesti_ilma_teadmata": 82.7,
+    "n": 15,
+    "parnu": [
+     547,
+     697,
+     78.5
+    ],
+    "ages": null,
+    "date": null
    }
-  ],
+  },
   "year": "2025",
-  "n_areas": 17,
-  "eesti": 82.8
+  "n_areas": 15,
+  "eesti": 82.7
  },
  {
   "id": "vakts_dtap",
   "ok": true,
-  "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/02Nakkushaigused/NH11.px",
-  "title": "NH11: 2-aastaste laste immuniseerimisega hõlmatus haiguse ja maakonna järgi (%)",
-  "variables": [
-   {
-    "code": "Aasta",
-    "text": "Aasta",
-    "n": 24,
-    "sample": [
-     "2002",
-     "2003",
-     "2004",
-     "2005",
-     "2006",
-     "2007",
-     "2008",
-     "2009"
-    ]
+  "periods": {
+   "2022": {
+    "eesti": 75.6,
+    "eesti_ilma_teadmata": 75.6,
+    "n": 15,
+    "parnu": [
+     681,
+     830,
+     82.0
+    ],
+    "ages": null,
+    "date": null
    },
-   {
-    "code": "Maakond",
-    "text": "Maakond",
-    "n": 19,
-    "sample": [
-     "Eesti kokku",
-     "Harju maakond*",
-     "Tallinn",
-     "Hiiu maakond",
-     "Ida-Viru maakond*",
-     "Narva linn",
-     "Jõgeva maakond",
-     "Järva maakond"
-    ]
+   "2023": {
+    "eesti": 81.5,
+    "eesti_ilma_teadmata": 81.5,
+    "n": 15,
+    "parnu": [
+     673,
+     847,
+     79.5
+    ],
+    "ages": null,
+    "date": null
    },
-   {
-    "code": "Haigus",
-    "text": "Haigus",
-    "n": 6,
-    "sample": [
-     "Difteeria ja teetanus",
-     "Läkaköha",
-     "Poliomüeliit",
-     "Leetrid, mumps, punetised",
-     "B-hepatiit",
-     "Haemophilus influenzae tüüp B (Hib)"
-    ]
+   "2024": {
+    "eesti": 83.0,
+    "eesti_ilma_teadmata": 83.0,
+    "n": 15,
+    "parnu": [
+     638,
+     767,
+     83.2
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2025": {
+    "eesti": 82.1,
+    "eesti_ilma_teadmata": 82.1,
+    "n": 15,
+    "parnu": [
+     550,
+     697,
+     78.9
+    ],
+    "ages": null,
+    "date": null
    }
-  ],
+  },
   "year": "2025",
-  "n_areas": 17,
-  "eesti": 82.3
+  "n_areas": 15,
+  "eesti": 82.1
+ },
+ {
+  "id": "vakts_hpv_t",
+  "ok": true,
+  "periods": {
+   "2022": {
+    "eesti": 61.9,
+    "eesti_ilma_teadmata": 61.9,
+    "n": 15,
+    "parnu": [
+     303,
+     542,
+     55.9
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2023": {
+    "eesti": 62.6,
+    "eesti_ilma_teadmata": 62.6,
+    "n": 15,
+    "parnu": [
+     329,
+     577,
+     57.0
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2024": {
+    "eesti": 63.2,
+    "eesti_ilma_teadmata": 63.2,
+    "n": 15,
+    "parnu": [
+     304,
+     518,
+     58.7
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2025": {
+    "eesti": 65.0,
+    "eesti_ilma_teadmata": 65.0,
+    "n": 15,
+    "parnu": [
+     284,
+     491,
+     57.8
+    ],
+    "ages": null,
+    "date": null
+   }
+  },
+  "year": "2025",
+  "n_areas": 15,
+  "eesti": 65.0
+ },
+ {
+  "id": "vakts_hpv_p",
+  "ok": true,
+  "periods": {
+   "2022": {
+    "eesti": 0.3,
+    "eesti_ilma_teadmata": 0.3,
+    "n": 15,
+    "parnu": [
+     1,
+     542,
+     0.2
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2023": {
+    "eesti": 0.4,
+    "eesti_ilma_teadmata": 0.4,
+    "n": 15,
+    "parnu": [
+     1,
+     523,
+     0.2
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2024": {
+    "eesti": 44.3,
+    "eesti_ilma_teadmata": 44.3,
+    "n": 15,
+    "parnu": [
+     214,
+     556,
+     38.5
+    ],
+    "ages": null,
+    "date": null
+   },
+   "2025": {
+    "eesti": 54.6,
+    "eesti_ilma_teadmata": 54.6,
+    "n": 15,
+    "parnu": [
+     284,
+     509,
+     55.8
+    ],
+    "ages": null,
+    "date": null
+   }
+  },
+  "year": "2025",
+  "n_areas": 15,
+  "eesti": 54.6
  },
  {
   "id": "gripp60_hooaeg",
   "ok": true,
-  "seasons": {
+  "ages_available": [
+   "-1   ",
+   "0-7  ",
+   "20-59",
+   "60-79",
+   "8-19 ",
+   "80+  "
+  ],
+  "periods": {
    "2022/2023": {
-    "date": "2023-10-01",
-    "eesti": 23.9,
+    "eesti": 22.4,
+    "eesti_ilma_teadmata": 22.3,
     "n": 15,
-    "sample": {
-     "Rapla maakond": 23.7,
-     "Võru maakond": 25.9,
-     "Hiiu maakond": 30.8
-    }
+    "parnu": [
+     6604,
+     25548,
+     25.8
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2023-10-01"
    },
    "2023/2024": {
-    "date": "2024-09-29",
-    "eesti": 24.2,
+    "eesti": 24.8,
+    "eesti_ilma_teadmata": 24.7,
     "n": 15,
-    "sample": {
-     "Hiiu maakond": 35.0,
-     "Võru maakond": 25.2,
-     "Viljandi maakond": 30.1
-    }
+    "parnu": [
+     6800,
+     25884,
+     26.3
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2024-09-29"
    },
    "2024/2025": {
-    "date": "2025-09-28",
-    "eesti": 23.5,
+    "eesti": 23.2,
+    "eesti_ilma_teadmata": 23.2,
     "n": 15,
-    "sample": {
-     "Harju maakond": 20.2,
-     "Rapla maakond": 24.4,
-     "Põlva maakond": 30.7
-    }
+    "parnu": [
+     6586,
+     26117,
+     25.2
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2025-09-28"
    },
    "2025/2026": {
-    "date": "2026-09-27",
-    "eesti": 26.3,
+    "eesti": 26.4,
+    "eesti_ilma_teadmata": 26.3,
     "n": 15,
-    "sample": {
-     "Ida-Viru maakond": 18.5,
-     "Jõgeva maakond": 34.4,
-     "Harju maakond": 22.5
-    }
+    "parnu": [
+     7030,
+     26343,
+     26.7
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2026-09-27"
    },
    "2026/2027": {
-    "date": "2026-12-12",
-    "eesti": 19.3,
+    "eesti": 13.2,
+    "eesti_ilma_teadmata": 13.1,
     "n": 15,
-    "sample": {
-     "Saare maakond": 22.6,
-     "Hiiu maakond": 31.9,
-     "Tartu maakond": 26.8
-    }
+    "parnu": [
+     3721,
+     26343,
+     14.1
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2026-12-13"
    }
   },
   "year": "2025/2026",
   "n_areas": 15,
-  "eesti": 26.3
+  "eesti": 26.4
  },
  {
   "id": "gripp60_jooksev",
   "ok": true,
-  "seasons": {
+  "ages_available": [
+   "-1   ",
+   "0-7  ",
+   "20-59",
+   "60-79",
+   "8-19 ",
+   "80+  "
+  ],
+  "periods": {
    "2022/2023": {
-    "date": "2023-10-01",
-    "eesti": 23.9,
+    "eesti": 25.6,
+    "eesti_ilma_teadmata": 25.5,
     "n": 15,
-    "sample": {
-     "Põlva maakond": 31.0,
-     "Hiiu maakond": 30.8,
-     "Viljandi maakond": 27.3
-    }
+    "parnu": [
+     5716,
+     25474,
+     22.4
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2023-10-01"
    },
    "2023/2024": {
-    "date": "2024-09-29",
-    "eesti": 24.2,
+    "eesti": 24.7,
+    "eesti_ilma_teadmata": 24.6,
     "n": 15,
-    "sample": {
-     "Rapla maakond": 23.8,
-     "Hiiu maakond": 35.0,
-     "Lääne-Viru maakond": 28.0
-    }
+    "parnu": [
+     4719,
+     25913,
+     18.2
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2024-09-29"
    },
    "2024/2025": {
-    "date": "2025-09-28",
-    "eesti": 23.5,
+    "eesti": 23.3,
+    "eesti_ilma_teadmata": 23.3,
     "n": 15,
-    "sample": {
-     "Saare maakond": 26.9,
-     "Põlva maakond": 30.7,
-     "Viljandi maakond": 29.6
-    }
+    "parnu": [
+     6214,
+     26065,
+     23.8
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2025-09-28"
    },
    "2025/2026": {
-    "date": "2026-09-27",
-    "eesti": 26.3,
+    "eesti": 25.4,
+    "eesti_ilma_teadmata": 25.4,
     "n": 15,
-    "sample": {
-     "Järva maakond": 33.1,
-     "Rapla maakond": 25.7,
-     "Jõgeva maakond": 34.4
-    }
+    "parnu": [
+     5555,
+     26350,
+     21.1
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2026-09-27"
    },
    "2026/2027": {
-    "date": "2026-12-12",
-    "eesti": 19.3,
+    "eesti": 19.6,
+    "eesti_ilma_teadmata": 19.5,
     "n": 15,
-    "sample": {
-     "Põlva maakond": 26.3,
-     "Pärnu maakond": 19.0,
-     "Rapla maakond": 14.2
-    }
+    "parnu": [
+     5091,
+     26343,
+     19.3
+    ],
+    "ages": [
+     "60-79",
+     "80+  "
+    ],
+    "date": "2026-12-14"
    }
   },
-  "year": "2026/2027 seis 2026-12-12",
+  "year": "2026/2027 seis 2026-12-14",
   "n_areas": 15,
-  "eesti": 19.3
+  "eesti": 19.6
  },
  {
   "id": "kuriteod_koik",

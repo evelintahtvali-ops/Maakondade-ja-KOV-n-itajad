@@ -1,6 +1,18 @@
 {
  "tai": [
   {
+   "id": "SR00.px",
+   "text": "SR00: Sünnitajate üldnäitajad",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/02Synnid/SR00.px",
+   "updated": "2026-12-14T14:58:53"
+  },
+  {
+   "id": "SR000.px",
+   "text": "SR000: Sündinud laste üldnäitajad",
+   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/02Synnid/SR000.px",
+   "updated": "2026-12-14T15:53:09"
+  },
+  {
    "id": "SR001.px",
    "text": "SR001: Sünnid",
    "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/02Synnid/SR001.px",
