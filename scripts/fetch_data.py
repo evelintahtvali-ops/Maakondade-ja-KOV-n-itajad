@@ -218,7 +218,8 @@ def main():
                 r = ind["ratio"]
                 sel[r["var"]] = f"({r['num']})|({r['den']})"
             nyears = max(ind.get("years", 1), ind.get("avg_years", 1), ind.get("trend_years", 1))
-            m, info, rows = pxweb.fetch_table(url, years=nyears, select=sel, area_var=ind.get("area_var"))
+            m, info, rows = pxweb.fetch_table(url, years=nyears, select=sel, area_var=ind.get("area_var"), multi=[ind["ratio"]["var"]] if ind.get("ratio") else [])
+            entry["selected"] = info.get("selected")
             entry["title"] = m.get("title")
             entry["variables"] = [{"code": v["code"], "text": v["text"], "n": len(v["values"]), "sample": v.get("valueTexts", v["values"])[:8]} for v in m["variables"]]
             by_year = compute(ind, m, info, rows)

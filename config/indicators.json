@@ -323,7 +323,7 @@
    "table": "VIG14",
    "trend_years": 6,
    "select": {
-    "välispõhjus": "kokku",
+    "välispõhjus": "^Vigastuste välispõhjused kokku",
     "sugu": "^mehed ja naised$",
     "vanuserühm": "^vanuserühmad kokku$"
    },
@@ -338,7 +338,7 @@
    "table": "VIG14",
    "trend_years": 6,
    "select": {
-    "välispõhjus": "kokku",
+    "välispõhjus": "^Vigastuste välispõhjused kokku",
     "sugu": "^mehed$",
     "vanuserühm": "^vanuserühmad kokku$"
    },
@@ -353,7 +353,7 @@
    "table": "VIG14",
    "trend_years": 6,
    "select": {
-    "välispõhjus": "kokku",
+    "välispõhjus": "^Vigastuste välispõhjused kokku",
     "sugu": "^naised$",
     "vanuserühm": "^vanuserühmad kokku$"
    },
@@ -438,7 +438,7 @@
    "table": "VIG14",
    "trend_years": 6,
    "select": {
-    "välispõhjus": "kokku",
+    "välispõhjus": "^Vigastuste välispõhjused kokku",
     "sugu": "^mehed ja naised$",
     "vanuserühm": "^0-17$"
    },

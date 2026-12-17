@@ -58,8 +58,9 @@ def walk(base, path="", depth=0, max_depth=6, out=None):
     return out
 
 
-def build_query(m, years=None, select=None, area_var=None):
-    """Koostab päringu. select = {muutuja_teksti_regex: väärtuse_teksti_regex}."""
+def build_query(m, years=None, select=None, area_var=None, multi=()):
+    """Koostab päringu. select = {muutuja_teksti_regex: väärtuse_teksti_regex}.
+    Kui regex sobib mitme väärtusega, võetakse ainult esimene (v.a muutujad, mis on loetletud multi-s)."""
     select = select or {}
     q = []
     info = {}
@@ -71,7 +72,10 @@ def build_query(m, years=None, select=None, area_var=None):
             if re.search(vre, text, re.I) or re.search(vre, code, re.I):
                 hits = [c for c, t in zip(vals, vtexts) if re.search(valre, t, re.I)]
                 if hits:
+                    if not any(re.search(mv, text, re.I) for mv in multi):
+                        hits = hits[:1]
                     chosen = hits
+                    info.setdefault("selected", {})[text] = [t for c, t in zip(vals, vtexts) if c in hits]
                     break
         if chosen is None:
             if v.get("time") or re.search(r"^(aasta|vaatlusperiood|periood|year|uuringu aasta)", text, re.I):
@@ -131,8 +135,8 @@ def jsonstat_rows(js):
     return rows
 
 
-def fetch_table(table_url, years=None, select=None, area_var=None):
+def fetch_table(table_url, years=None, select=None, area_var=None, multi=()):
     m = meta(table_url)
-    q, info = build_query(m, years=years, select=select, area_var=area_var)
+    q, info = build_query(m, years=years, select=select, area_var=area_var, multi=multi)
     js = _req(table_url, q)
     return m, info, jsonstat_rows(js)
