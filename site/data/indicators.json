@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:20Z",
+ "generated": "2026-12-17T12:31Z",
  "indicators": [
   {
    "id": "rahvaarv",
@@ -1267,21 +1267,21 @@
    "table": "SD35",
    "eesti": 13.11,
    "values": {
-    "Rapla maakond": 7.56,
     "Lääne-Viru maakond": 24.21,
-    "Ida-Viru maakond": 12.19,
-    "Lääne maakond": 18.18,
-    "Saare maakond": 23.45,
+    "Põlva maakond": 21.89,
+    "Järva maakond": 14.38,
     "Tartu maakond": 13.04,
-    "Harju maakond": 10.45,
+    "Rapla maakond": 7.56,
+    "Ida-Viru maakond": 12.19,
     "Pärnu maakond": 15.17,
     "Valga maakond": 18.01,
+    "Jõgeva maakond": 20.51,
+    "Harju maakond": 10.45,
     "Hiiu maakond": 13.25,
-    "Võru maakond": 19.41,
-    "Järva maakond": 14.38,
-    "Põlva maakond": 21.89,
     "Viljandi maakond": 12.14,
-    "Jõgeva maakond": 20.51
+    "Võru maakond": 19.41,
+    "Saare maakond": 23.45,
+    "Lääne maakond": 18.18
    },
    "note": "standarditud kordaja, 3 aasta keskmine"
   },
@@ -1985,21 +1985,21 @@
    "table": "VIG14",
    "eesti": 134.7,
    "values": {
-    "Rapla maakond": 146.03,
-    "Pärnu maakond": 76.9,
-    "Valga maakond": 109.63,
-    "Hiiu maakond": 128.03,
+    "Harju maakond": 138.17,
     "Lääne-Viru maakond": 173.63,
-    "Võru maakond": 163.5,
-    "Ida-Viru maakond": 95.7,
-    "Lääne maakond": 123.4,
-    "Saare maakond": 119.17,
+    "Põlva maakond": 235.67,
+    "Hiiu maakond": 128.03,
     "Järva maakond": 168.57,
     "Tartu maakond": 142.77,
-    "Põlva maakond": 235.67,
-    "Harju maakond": 138.17,
+    "Rapla maakond": 146.03,
     "Viljandi maakond": 124.3,
-    "Jõgeva maakond": 106.33
+    "Võru maakond": 163.5,
+    "Ida-Viru maakond": 95.7,
+    "Pärnu maakond": 76.9,
+    "Saare maakond": 119.17,
+    "Valga maakond": 109.63,
+    "Jõgeva maakond": 106.33,
+    "Lääne maakond": 123.4
    },
    "note": "3 aasta keskmine; vaimse tervise kaudne näitaja"
   },
