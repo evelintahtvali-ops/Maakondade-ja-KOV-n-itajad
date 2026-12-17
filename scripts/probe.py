@@ -6,6 +6,7 @@ cat = {t["id"].split(".")[0].upper(): t["url"] for t in json.load(open("data/cat
 url = cat["THT014"]
 m = meta(url)
 info = [{"code": v["code"], "text": v["text"], "values": v.get("valueTexts", v["values"])} for v in m["variables"]]
+json.dump({"title": m["title"], "vars": info}, open("data/probe.json", "w"), ensure_ascii=False, indent=0)
 q = []
 for v in m["variables"]:
     vals, texts = v["values"], v.get("valueTexts", v["values"])
@@ -13,11 +14,14 @@ for v in m["variables"]:
     if v.get("time") or t.startswith("aasta"):
         sel = vals[-1:]
     elif "ameti" in t:
-        sel = [x for x, tx in zip(vals, texts) if any(k in tx.lower() for k in ["arstid", "õed", "hambaarst", "kokku"])]
+        sel = [x for x, tx in zip(vals, texts) if any(k in tx.lower() for k in ["arst", "õde", "õed", "kokku"])] or vals
     else:
         sel = vals
     q.append({"code": v["code"], "selection": {"filter": "item", "values": sel}})
-js = _req(url, {"query": q, "response": {"format": "json-stat2"}})
+try:
+    js = _req(url, {"query": q, "response": {"format": "json-stat2"}})
+except Exception as e:
+    print(e); sys.exit(0)
 dims = js["id"]; vals = js["value"]
 labels = [list(js["dimension"][d]["category"]["label"].values()) for d in dims]
 rows = [dict(zip(dims, c), value=vals[i]) for i, c in enumerate(itertools.product(*labels))]
