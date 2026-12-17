@@ -3,6 +3,14 @@
   "id": "rahvaarv",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/RV0240",
+  "selected": {
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Vanus": [
+    "Kokku"
+   ]
+  },
   "title": "RV0240: RAHVASTIK SOO, VANUSE JA ELUKOHA JÄRGI, 1. JAANUAR",
   "variables": [
    {
@@ -69,6 +77,12 @@
   "id": "vanus65",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/RV063U",
+  "selected": {
+   "Näitaja": [
+    "Rahvaarv",
+    "Rahvastik vanuses 65 ja enam"
+   ]
+  },
   "title": "RV063U: ÜLALPEETAVATE MÄÄR PIIRKONNA/HALDUSÜKSUSE JÄRGI, 1. JAANUAR",
   "variables": [
    {
@@ -122,6 +136,12 @@
   "id": "vanus0_14",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/RV063U",
+  "selected": {
+   "Näitaja": [
+    "Rahvaarv",
+    "Rahvastik vanuses 0-14"
+   ]
+  },
   "title": "RV063U: ÜLALPEETAVATE MÄÄR PIIRKONNA/HALDUSÜKSUSE JÄRGI, 1. JAANUAR",
   "variables": [
    {
@@ -175,6 +195,11 @@
   "id": "ylalpeetavad",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/RV063U",
+  "selected": {
+   "Näitaja": [
+    "Ülalpeetavate määr"
+   ]
+  },
   "title": "RV063U: ÜLALPEETAVATE MÄÄR PIIRKONNA/HALDUSÜKSUSE JÄRGI, 1. JAANUAR",
   "variables": [
    {
@@ -228,6 +253,14 @@
   "id": "eluiga_mehed",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/05Eluiga/OE0452.px",
+  "selected": {
+   "Sugu": [
+    "Mehed"
+   ],
+   "Vanuserühm": [
+    "0"
+   ]
+  },
   "title": "OE0452: Oodatav eluiga sünnimomendil ja elada jäänud aastad soo, vanuserühma ja maakonna järgi",
   "variables": [
    {
@@ -294,6 +327,14 @@
   "id": "eluiga_naised",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/05Eluiga/OE0452.px",
+  "selected": {
+   "Sugu": [
+    "Naised"
+   ],
+   "Vanuserühm": [
+    "0"
+   ]
+  },
   "title": "OE0452: Oodatav eluiga sünnimomendil ja elada jäänud aastad soo, vanuserühma ja maakonna järgi",
   "variables": [
    {
@@ -360,6 +401,14 @@
   "id": "tervena_mehed",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/06TEaastad/TE753.px",
+  "selected": {
+   "Vanus": [
+    "0"
+   ],
+   "Sugu": [
+    "Mehed"
+   ]
+  },
   "title": "TE753: Tervena elada jäänud aastad soo, vanuse ja maakonna järgi",
   "variables": [
    {
@@ -420,6 +469,14 @@
   "id": "tervena_naised",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/06TEaastad/TE753.px",
+  "selected": {
+   "Vanus": [
+    "0"
+   ],
+   "Sugu": [
+    "Naised"
+   ]
+  },
   "title": "TE753: Tervena elada jäänud aastad soo, vanuse ja maakonna järgi",
   "variables": [
    {
@@ -480,6 +537,17 @@
   "id": "sur_vereringe",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/04Surmad/SD23.px",
+  "selected": {
+   "Kordaja liik": [
+    "Standarditud suremuskordaja"
+   ],
+   "Surma põhjus": [
+    "Vereringeelundite haigused (I00-I99)"
+   ],
+   "Sugu": [
+    "Mehed ja naised"
+   ]
+  },
   "title": "SD23: Standarditud suremuskordajad 100 000 elaniku kohta põhjuse, soo ja maakonna järgi",
   "variables": [
    {
@@ -551,6 +619,17 @@
   "id": "sur_kasvajad",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/04Surmad/SD23.px",
+  "selected": {
+   "Kordaja liik": [
+    "Standarditud suremuskordaja"
+   ],
+   "Surma põhjus": [
+    "Pahaloomulised kasvajad (C00-C97)"
+   ],
+   "Sugu": [
+    "Mehed ja naised"
+   ]
+  },
   "title": "SD23: Standarditud suremuskordajad 100 000 elaniku kohta põhjuse, soo ja maakonna järgi",
   "variables": [
    {
@@ -622,6 +701,17 @@
   "id": "sur_vigastused",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/04Surmad/SD23.px",
+  "selected": {
+   "Kordaja liik": [
+    "Standarditud suremuskordaja"
+   ],
+   "Surma põhjus": [
+    "Õnnetusjuhtumid, mürgistused ja traumad (V01-Y89)"
+   ],
+   "Sugu": [
+    "Mehed ja naised"
+   ]
+  },
   "title": "SD23: Standarditud suremuskordajad 100 000 elaniku kohta põhjuse, soo ja maakonna järgi",
   "variables": [
    {
@@ -693,6 +783,14 @@
   "id": "sur_alkohol",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/04Surmad/SD40.px",
+  "selected": {
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Surma põhjus": [
+    "Standarditud suremuskordaja 100 000 elaniku kohta alkoholist põhjustatud haigustesse"
+   ]
+  },
   "title": "SD40: Surmad alkoholi tarvitamisest põhjustatud haigustesse soo ja maakonna järgi",
   "variables": [
    {
@@ -759,6 +857,14 @@
   "id": "suitsiid",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/01Rahvastik/04Surmad/SD35.px",
+  "selected": {
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Näitaja": [
+    "Standarditud suitsiidikordaja 100 000 elaniku kohta"
+   ]
+  },
   "title": "SD35: Suitsiidid, standarditud suitsiidikordaja ja suitsiidide üldkordaja 100 000 elaniku kohta soo, maakonna, vanuserühma, haridustaseme või rahvuse järgi",
   "variables": [
    {
@@ -820,6 +926,17 @@
   "id": "diabeet2",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/01Esmashaigestumus/EH04.px",
+  "selected": {
+   "Diagnoos (RHK-10)": [
+    "..Insuliinisõltumatu (II tüüpi) suhkurtõbi (E11)"
+   ],
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Vanuserühm": [
+    "Vanuserühmad kokku"
+   ]
+  },
   "title": "EH04: Diabeedi esmashaigestumus 100 000 elaniku kohta soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -897,6 +1014,17 @@
   "id": "diabeet2_m",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/01Esmashaigestumus/EH04.px",
+  "selected": {
+   "Diagnoos (RHK-10)": [
+    "..Insuliinisõltumatu (II tüüpi) suhkurtõbi (E11)"
+   ],
+   "Sugu": [
+    "Mehed"
+   ],
+   "Vanuserühm": [
+    "Vanuserühmad kokku"
+   ]
+  },
   "title": "EH04: Diabeedi esmashaigestumus 100 000 elaniku kohta soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -974,6 +1102,17 @@
   "id": "diabeet2_n",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/01Esmashaigestumus/EH04.px",
+  "selected": {
+   "Diagnoos (RHK-10)": [
+    "..Insuliinisõltumatu (II tüüpi) suhkurtõbi (E11)"
+   ],
+   "Sugu": [
+    "Naised"
+   ],
+   "Vanuserühm": [
+    "Vanuserühmad kokku"
+   ]
+  },
   "title": "EH04: Diabeedi esmashaigestumus 100 000 elaniku kohta soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -1051,6 +1190,14 @@
   "id": "vahk",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK40.px",
+  "selected": {
+   "Paige/paikmegrupp": [
+    "Kõik paikmed (C00-C97)"
+   ],
+   "Sugu": [
+    "Mehed ja naised"
+   ]
+  },
   "title": "PK40: Pahaloomuliste kasvajate haigestumuskordajad 100 000 elaniku kohta paikmegruppide / valitud paikmete, soo ja maakonna järgi",
   "variables": [
    {
@@ -1117,6 +1264,14 @@
   "id": "vahk_m",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK40.px",
+  "selected": {
+   "Paige/paikmegrupp": [
+    "Kõik paikmed (C00-C97)"
+   ],
+   "Sugu": [
+    "Mehed"
+   ]
+  },
   "title": "PK40: Pahaloomuliste kasvajate haigestumuskordajad 100 000 elaniku kohta paikmegruppide / valitud paikmete, soo ja maakonna järgi",
   "variables": [
    {
@@ -1183,6 +1338,14 @@
   "id": "vahk_n",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK40.px",
+  "selected": {
+   "Paige/paikmegrupp": [
+    "Kõik paikmed (C00-C97)"
+   ],
+   "Sugu": [
+    "Naised"
+   ]
+  },
   "title": "PK40: Pahaloomuliste kasvajate haigestumuskordajad 100 000 elaniku kohta paikmegruppide / valitud paikmete, soo ja maakonna järgi",
   "variables": [
    {
@@ -1249,6 +1412,14 @@
   "id": "vahk_kops_m",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK40.px",
+  "selected": {
+   "Paige/paikmegrupp": [
+    "Hingamis-, rindkeresisesed elundid (C30-C39)"
+   ],
+   "Sugu": [
+    "Mehed"
+   ]
+  },
   "title": "PK40: Pahaloomuliste kasvajate haigestumuskordajad 100 000 elaniku kohta paikmegruppide / valitud paikmete, soo ja maakonna järgi",
   "variables": [
    {
@@ -1315,6 +1486,14 @@
   "id": "vahk_kops_n",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/04PahaloomulisedKasvajad/PK40.px",
+  "selected": {
+   "Paige/paikmegrupp": [
+    "Hingamis-, rindkeresisesed elundid (C30-C39)"
+   ],
+   "Sugu": [
+    "Naised"
+   ]
+  },
   "title": "PK40: Pahaloomuliste kasvajate haigestumuskordajad 100 000 elaniku kohta paikmegruppide / valitud paikmete, soo ja maakonna järgi",
   "variables": [
    {
@@ -1381,6 +1560,17 @@
   "id": "vigastus_ravi",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/09Vigastused/VIG14.px",
+  "selected": {
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Välispõhjus (RHK-10)": [
+    "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)"
+   ],
+   "Vanuserühm": [
+    "Vanuserühmad kokku"
+   ]
+  },
   "title": "VIG14: Vigastuse tõttu ravi vajanud isikud 100 000 elaniku kohta välispõhjuse, soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -1456,12 +1646,23 @@
   ],
   "year": "2025",
   "n_areas": 15,
-  "eesti": 82.2
+  "eesti": 10386.8
  },
  {
   "id": "vigastus_ravi_m",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/09Vigastused/VIG14.px",
+  "selected": {
+   "Sugu": [
+    "Mehed"
+   ],
+   "Välispõhjus (RHK-10)": [
+    "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)"
+   ],
+   "Vanuserühm": [
+    "Vanuserühmad kokku"
+   ]
+  },
   "title": "VIG14: Vigastuse tõttu ravi vajanud isikud 100 000 elaniku kohta välispõhjuse, soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -1537,12 +1738,23 @@
   ],
   "year": "2025",
   "n_areas": 15,
-  "eesti": 75.9
+  "eesti": 11875.6
  },
  {
   "id": "vigastus_ravi_n",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/09Vigastused/VIG14.px",
+  "selected": {
+   "Sugu": [
+    "Naised"
+   ],
+   "Välispõhjus (RHK-10)": [
+    "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)"
+   ],
+   "Vanuserühm": [
+    "Vanuserühmad kokku"
+   ]
+  },
   "title": "VIG14: Vigastuse tõttu ravi vajanud isikud 100 000 elaniku kohta välispõhjuse, soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -1618,12 +1830,29 @@
   ],
   "year": "2025",
   "n_areas": 15,
-  "eesti": 87.9
+  "eesti": 9041
  },
  {
   "id": "ylekaal_1kl",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/10COSI/COSI02.px",
+  "selected": {
+   "Klass": [
+    "1. klass"
+   ],
+   "Sugu": [
+    "Poisid ja tüdrukud"
+   ],
+   "Meetod": [
+    "WHO"
+   ],
+   "Näitaja": [
+    "protsent"
+   ],
+   "Kehamassiindeksi kategooria": [
+    "Ülemäärane kehakaal"
+   ]
+  },
   "title": "COSI02: 1., 4. ja 7. klassi laste kehamassiindeksi kategooriad erinevate meetodite, soo ja maakonna järgi",
   "variables": [
    {
@@ -1707,6 +1936,23 @@
   "id": "ylekaal_1kl_p",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/10COSI/COSI02.px",
+  "selected": {
+   "Klass": [
+    "1. klass"
+   ],
+   "Sugu": [
+    "Poisid"
+   ],
+   "Meetod": [
+    "WHO"
+   ],
+   "Näitaja": [
+    "protsent"
+   ],
+   "Kehamassiindeksi kategooria": [
+    "Ülemäärane kehakaal"
+   ]
+  },
   "title": "COSI02: 1., 4. ja 7. klassi laste kehamassiindeksi kategooriad erinevate meetodite, soo ja maakonna järgi",
   "variables": [
    {
@@ -1790,6 +2036,23 @@
   "id": "ylekaal_1kl_t",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/05Uuringud/10COSI/COSI02.px",
+  "selected": {
+   "Klass": [
+    "1. klass"
+   ],
+   "Sugu": [
+    "Tüdrukud"
+   ],
+   "Meetod": [
+    "WHO"
+   ],
+   "Näitaja": [
+    "protsent"
+   ],
+   "Kehamassiindeksi kategooria": [
+    "Ülemäärane kehakaal"
+   ]
+  },
   "title": "COSI02: 1., 4. ja 7. klassi laste kehamassiindeksi kategooriad erinevate meetodite, soo ja maakonna järgi",
   "variables": [
    {
@@ -1873,6 +2136,17 @@
   "id": "enesekahj_0_17",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/09Vigastused/VIG14.px",
+  "selected": {
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Välispõhjus (RHK-10)": [
+    "Tahtlik enesekahjustus (X60-X84)"
+   ],
+   "Vanuserühm": [
+    "0-17"
+   ]
+  },
   "title": "VIG14: Vigastuse tõttu ravi vajanud isikud 100 000 elaniku kohta välispõhjuse, soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -1954,6 +2228,17 @@
   "id": "vigastus_0_17",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/09Vigastused/VIG14.px",
+  "selected": {
+   "Sugu": [
+    "Mehed ja naised"
+   ],
+   "Välispõhjus (RHK-10)": [
+    "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)"
+   ],
+   "Vanuserühm": [
+    "0-17"
+   ]
+  },
   "title": "VIG14: Vigastuse tõttu ravi vajanud isikud 100 000 elaniku kohta välispõhjuse, soo, vanuserühma ja elukoha järgi",
   "variables": [
    {
@@ -2029,12 +2314,17 @@
   ],
   "year": "2025",
   "n_areas": 15,
-  "eesti": 93.2
+  "eesti": 15939.9
  },
  {
   "id": "soel_rind",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/07Soeluuringud/VSR03.px",
+  "selected": {
+   "Näitaja": [
+    "Sihtrühma uuringuga hõlmatus (%)"
+   ]
+  },
   "title": "VSR03: Rinnavähi sõeluuringu sihtrühma hõlmatus mammograafilise uuringuga maakonna järgi",
   "variables": [
    {
@@ -2086,6 +2376,11 @@
   "id": "soel_emakakael",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/07Soeluuringud/VSR13.px",
+  "selected": {
+   "Näitaja": [
+    "Sihtrühma uuringuga hõlmatus (%)"
+   ]
+  },
   "title": "VSR13: Emakakaelavähi sõeluuringu sihtrühma hõlmatus uuringuga maakonna järgi",
   "variables": [
    {
@@ -2139,6 +2434,14 @@
   "id": "soel_sool",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/02Haigestumus/07Soeluuringud/VSR23.px",
+  "selected": {
+   "Näitaja": [
+    "Sihtrühma uuringuga hõlmatus (%)"
+   ],
+   "Sugu": [
+    "Mehed ja naised"
+   ]
+  },
   "title": "VSR23: Soolevähi sõeluuringu sihtrühma hõlmatus uuringuga maakonna ja soo järgi",
   "variables": [
    {
@@ -2597,21 +2900,21 @@
     ]
    },
    "2026/2027": {
-    "eesti": 19.5,
-    "eesti_ilma_teadmata": 19.6,
+    "eesti": 20.1,
+    "eesti_ilma_teadmata": 20.1,
     "n": 15,
     "parnu": [
-     5091,
+     5146,
      26343,
-     19.3
+     19.5
     ],
     "ages": [
      "60-79",
      "80+  "
     ],
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "totals": [
-     73303,
+     75397,
      137,
      375006
     ]
@@ -2714,29 +3017,29 @@
     ]
    },
    "2026/2027": {
-    "eesti": 19.5,
-    "eesti_ilma_teadmata": 19.6,
+    "eesti": 20.1,
+    "eesti_ilma_teadmata": 20.1,
     "n": 15,
     "parnu": [
-     5091,
+     5146,
      26343,
-     19.3
+     19.5
     ],
     "ages": [
      "60-79",
      "80+  "
     ],
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "totals": [
-     73303,
+     75397,
      137,
      375006
     ]
    }
   },
-  "year": "2026/2027 seis 2026-12-14",
+  "year": "2026/2027 seis 2026-12-15",
   "n_areas": 15,
-  "eesti": 19.5
+  "eesti": 20.1
  },
  {
   "id": "kuriteod_koik",
@@ -2861,6 +3164,14 @@
   "id": "vt_uimasti",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/07Terviseprofiilid/02MKKOV/PO03.px",
+  "selected": {
+   "Näitaja": [
+    "Kordaja 100 000 elaniku kohta"
+   ],
+   "Väärteo liik": [
+    "Alaealiste uimastiväärteod (alkoholi- ja tubakaseaduse rikkumine, narkoväärtegu (NPALS))"
+   ]
+  },
   "title": "PO03: Väärteod (avaliku korra, alkoholiseaduse, alaealiste uimastite ja joobes juhtimise rikkumised) ja kordaja 100 000 elaniku kohta haldusüksuse järgi, haldusjaotus seisuga 01.01.2018",
   "variables": [
    {
@@ -2922,6 +3233,14 @@
   "id": "vt_avalik",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/07Terviseprofiilid/02MKKOV/PO03.px",
+  "selected": {
+   "Näitaja": [
+    "Kordaja 100 000 elaniku kohta"
+   ],
+   "Väärteo liik": [
+    "Avaliku korra rikkumised (KarS § 262)"
+   ]
+  },
   "title": "PO03: Väärteod (avaliku korra, alkoholiseaduse, alaealiste uimastite ja joobes juhtimise rikkumised) ja kordaja 100 000 elaniku kohta haldusüksuse järgi, haldusjaotus seisuga 01.01.2018",
   "variables": [
    {
@@ -2983,6 +3302,14 @@
   "id": "vt_alkoseadus",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/07Terviseprofiilid/02MKKOV/PO03.px",
+  "selected": {
+   "Näitaja": [
+    "Kordaja 100 000 elaniku kohta"
+   ],
+   "Väärteo liik": [
+    "Alkoholiseaduse rikkumised"
+   ]
+  },
   "title": "PO03: Väärteod (avaliku korra, alkoholiseaduse, alaealiste uimastite ja joobes juhtimise rikkumised) ja kordaja 100 000 elaniku kohta haldusüksuse järgi, haldusjaotus seisuga 01.01.2018",
   "variables": [
    {
@@ -3044,6 +3371,11 @@
   "id": "joobes_juhid",
   "ok": true,
   "url": "https://statistika.tai.ee/api/v1/et/Andmebaas/07Terviseprofiilid/02MKKOV/PO02.px",
+  "selected": {
+   "Näitaja": [
+    "Kordaja 100 000 elaniku kohta"
+   ]
+  },
   "title": "PO02: Politsei tabatud joobes mootorsõidukijuhid (isikud) ja kordaja 100 000 elaniku kohta haldusüksuse järgi, haldusjaotus seisuga 01.01.2018",
   "variables": [
    {
@@ -3094,6 +3426,11 @@
   "id": "palk",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/PA117",
+  "selected": {
+   "Näitaja": [
+    "Keskmine brutokuupalk, eurot"
+   ]
+  },
   "title": "PA117: KESKMINE BRUTOKUUPALK, MEDIAAN JA TÖÖTAJATE ARV HALDUSÜKSUSE JÄRGI (KVARTALID)",
   "variables": [
    {
@@ -3146,6 +3483,11 @@
   "id": "palk_mediaan",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/PA117",
+  "selected": {
+   "Näitaja": [
+    "Brutokuupalga mediaan (V detsiil), eurot"
+   ]
+  },
   "title": "PA117: KESKMINE BRUTOKUUPALK, MEDIAAN JA TÖÖTAJATE ARV HALDUSÜKSUSE JÄRGI (KVARTALID)",
   "variables": [
    {
@@ -3198,6 +3540,7 @@
   "id": "pension",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/SK154",
+  "selected": null,
   "title": "SK154: KESKMINE PENSION KUUS MAAKONNA JÄRGI, 1. JAANUAR",
   "variables": [
    {
@@ -3239,6 +3582,11 @@
   "id": "vaesus",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/LES20",
+  "selected": {
+   "Näitaja": [
+    "Suhtelise vaesuse määr, %"
+   ]
+  },
   "title": "LES20: VAESUSE JA ILMAJÄETUSE MÄÄR ELUKOHA JÄRGI",
   "variables": [
    {
@@ -3292,6 +3640,11 @@
   "id": "toimetulek",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/SK410",
+  "selected": {
+   "Näitaja": [
+    "Rahuldatud taotluste arv toimetulekupiiri tagamiseks 1000 elaniku kohta"
+   ]
+  },
   "title": "SK410: TOIMETULEKUTOETUSED PIIRKONNA/HALDUSÜKSUSE JÄRGI",
   "variables": [
    {
@@ -3347,6 +3700,11 @@
   "id": "puue",
   "ok": true,
   "url": "https://andmed.stat.ee/api/v1/et/stat/THV21",
+  "selected": {
+   "Näitaja": [
+    "Puudega inimeste osatähtsus, %"
+   ]
+  },
   "title": "THV21: PUUDEGA INIMESED MAAKONNA JÄRGI, 1. JAANUAR",
   "variables": [
    {
