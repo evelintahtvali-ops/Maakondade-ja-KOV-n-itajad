@@ -1,9 +1,9 @@
-"""Abiskript: THT014 tervishoiutöötajad maakonniti (data/probe.json)."""
+"""Abiskript: THT010 hambaravi maakonniti (data/probe.json)."""
 import json, sys, itertools
 sys.path.insert(0, "scripts")
 from pxweb import meta, _req
 cat = {t["id"].split(".")[0].upper(): t["url"] for t in json.load(open("data/catalog.json"))["tai"]}
-url = cat["THT014"]
+url = cat["THT010"]
 m = meta(url)
 info = [{"code": v["code"], "text": v["text"], "values": v.get("valueTexts", v["values"])} for v in m["variables"]]
 json.dump({"title": m["title"], "vars": info}, open("data/probe.json", "w"), ensure_ascii=False, indent=0)
