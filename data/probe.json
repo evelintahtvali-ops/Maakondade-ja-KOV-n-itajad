@@ -1,1417 +1,5271 @@
 {
-"title": "VIG14: Vigastuse tõttu ravi vajanud isikud 100 000 elaniku kohta välispõhjuse, soo, vanuserühma ja elukoha järgi",
+"title": "THT014: Tervishoiutöötajad, täidetud ametikohad ja ületunnid ametiala ja maakonna järgi",
+"vars": [
+{
+"code": "Aasta",
+"text": "Aasta",
+"values": [
+"2013",
+"2014",
+"2015",
+"2016",
+"2017",
+"2018",
+"2019",
+"2020",
+"2021",
+"2022",
+"2023",
+"2024",
+"2025"
+]
+},
+{
+"code": "Näitaja",
+"text": "Näitaja",
+"values": [
+"Absoluutarv",
+"Kordaja 100 000 elaniku kohta"
+]
+},
+{
+"code": "Tervishoiutöötajate ja täidetud ametikohtade arv",
+"text": "Tervishoiutöötajate ja täidetud ametikohtade arv",
+"values": [
+"Töötavad isikud",
+"Täidetud ametikohad lepingulise koormuse järgi",
+"Tegelikult täidetud ametikohad",
+"Ületundidest tulenev täiendav täidetud ametikohtade arv"
+]
+},
+{
+"code": "Ametiala",
+"text": "Ametiala",
+"values": [
+"Tervishoiutöötajad kokku",
+"Arstid",
+"Õed ja ämmaemandad",
+"..Õed",
+"Teised tervishoiutöötajad"
+]
+},
+{
+"code": "Maakond",
+"text": "Maakond",
+"values": [
+"Eesti kokku",
+"Harju maakond",
+"..Tallinn",
+"Hiiu maakond",
+"Ida-Viru maakond",
+"Jõgeva maakond",
+"Järva maakond",
+"Lääne maakond",
+"Lääne-Viru maakond",
+"Põlva maakond",
+"Pärnu maakond",
+"Rapla maakond",
+"Saare maakond",
+"Tartu maakond",
+"..Tartu",
+"Valga maakond",
+"Viljandi maakond",
+"Võru maakond"
+]
+}
+],
 "dims": [
 "ContentsCode",
 "Aasta",
-"Elukoht",
-"Sugu",
-"Välispõhjus (RHK-10)",
-"Vanuserühm"
+"Näitaja",
+"Tervishoiutöötajate ja täidetud ametikohtade arv",
+"Ametiala",
+"Maakond"
 ],
 "rows": [
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 11141.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 16215.6
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 9925.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 13455.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 17382
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 13703.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 10744.6
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 10030.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 9400.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 9303.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 8425.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 9270.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 12188.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 12727.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 17839
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 11378.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 14634.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 19117
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 15684.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 13379.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 12225.3
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 10799
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 9908.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 8632
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 9040.6
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 11286.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 9710.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 14510.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 8662.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 12223.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 15555.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 11643.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 7929.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 7672.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 7983.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 8769.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 8284.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 9381.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 12452.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 10419.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 14695.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 9396.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 12913.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 15322.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 12686.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 11612.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 9780.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 8847.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 8854.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 7445.3
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 8179.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 10244.3
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 12238.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 16488.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 11116.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 14028.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 17101.2
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 15174.6
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 14732.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 12133.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 10139.3
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 9511.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 8269.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 8729.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 10085.3
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 8803.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 12836.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 7925.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 11727.6
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 13484.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 10157.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 8193.3
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 7202.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 7575.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 8270.6
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 6849.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 7919.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2024",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 10288.4
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 10386.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 15939.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 9089.7
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 13607.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 16963.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 13144.5
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 9918.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 9429.8
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 8480.1
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 8269.9
-},
-{
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
-"Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 7366.5
-},
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 28145
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 14533
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 13543
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 129
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 2382
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 351
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 325
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 383
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 611
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 400
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 1606
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 375
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 568
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 6225
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 5909
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 454
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 1070
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 667
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 4922
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 2685
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 2551
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 42
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 330
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 71
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 74
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 76
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 115
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 76
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 292
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 81
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 117
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 1365
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 1312
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 106
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 209
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 131
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 10115
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 5181
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 4709
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 50
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 945
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 108
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 118
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 101
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 238
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 125
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 589
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 127
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 200
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 2221
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 2117
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 180
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 334
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 239
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 9658
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 4913
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 4446
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 45
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 924
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 107
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 108
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 100
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 220
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 122
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 562
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 117
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 187
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 2130
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 2025
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 175
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 317
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 223
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 25195.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 12519.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 11498.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 80.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 2146.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 257.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 255.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 302.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 501.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 309.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 1319.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 289.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 476.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 5078.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 4792.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 313.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 843.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 500.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 4406.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 2218.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 2077
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 16.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 263.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 41.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 47.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 38.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 75.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 45.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 201.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 48.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 73.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 1090.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 1048.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 46.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 128.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 69.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 9481.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 4668.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 4172
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 35.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 874.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 85
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 106.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 89
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 213.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 104.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 512
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 99.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 189.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 1899.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 1800
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 142.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 268
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 193.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 9067.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 4441.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 3953.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 31.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 856.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 84.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 97
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 88.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 199.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 103.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 486.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 95.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 181.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 1823.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 1724.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 139
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 255.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 182.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 23119.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 11272.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 10367.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 77.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 1982.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 238.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 236.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 282.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 475.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 288.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 1263.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 249.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 432
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 4756.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 4482.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 300.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 785.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 476.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 4051.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 1975.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 1854.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 16.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 262.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 38.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 45.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 38.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 72.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 42.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 197.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 41.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 67
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 1025
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 985.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 45
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 119.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 63.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 8845.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 4260.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 3812.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 36.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 804.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 80.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 98.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 86.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 204
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 103.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 494.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 89.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 177.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 1821.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 1724.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 135.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 257.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 195.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 8470.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 4060.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 3621.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 32.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 785.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 80.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 89.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 86.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 190.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 102
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 472.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 86.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 170.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 1752.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 1656.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 132.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 246.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 183.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 1215.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 647.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 617.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 6.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 85.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 0
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 0.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 10.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 23.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 20
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 58.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 6.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 2.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 304.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 301.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 27.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 20.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 177.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 74.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 72.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 1.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 22.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 0
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 0
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 0.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 2.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 2.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 9.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 0.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 0.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 57.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 57.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 1.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 3.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 1.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 528.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 285.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 271.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 2.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 29.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 0
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 0.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 4.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 6.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 27.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 2.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 0.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 139.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 137.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 11.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 9.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 0.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 508
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 271.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 257.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 2.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 28.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 0
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 0.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 4.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 7.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 6.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 27
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 2.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 0.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 136.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 134.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 11.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 9.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Absoluutarv",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 0.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 2068.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 2254
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 2992.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 1548.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 1862.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 1323.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 1099
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 1896
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 1047.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 1722.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 1845.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 1111.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 1802
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 3776.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 5914.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 1679.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 2399.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 2009.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 361.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 416.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 563.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 504.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 258
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 267.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 250.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 376.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 197.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 327.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 335.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 240.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 371.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 828.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 1313.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 392.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 468.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 394.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 743.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 803.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 1040.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 600.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 738.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 407.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 399
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 500
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 408.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 538.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 676.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 376.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 634.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 1347.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 2119.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 665.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 748.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 720.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 709.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 762
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 982.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 540.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 722.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 403.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 365.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 495
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 377.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 525.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 645.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 346.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 593.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 1292.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 2027
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 647.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 710.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Töötavad isikud",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 671.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 1851.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 1941.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 2540.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 965.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 1678.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 970.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 865.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 1497
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 860.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 1332.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 1516.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 857
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 1511.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 3081.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 4797.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 1158.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 1890.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 1509.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 323.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 344
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 458.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 202.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 206
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 154.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 162
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 192.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 129.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 194.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 231.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 143.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 234.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 661.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 1049.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 172.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 288.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 209.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 696.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 724
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 921.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 425
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 683.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 320.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 359.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 440.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 365.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 451.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 588.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 294.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 602.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 1152.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 1801.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 527.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 600.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 583
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 666.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 688.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 873.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 379.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 669.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 318.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 328
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 438.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 341.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 445.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 559.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 282.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 576.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 1106.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 1726.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 514.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 572.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Täidetud ametikohad lepingulise koormuse järgi",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 551.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 1699
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 1748.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 2290.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 932.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 1550.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 899.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 801.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 1400.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 814.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 1243.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 1451.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 740.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 1370.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 2885.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 4486.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 1112.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 1761.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 1436.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 297.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 306.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 409.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 193.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 205.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 146.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 154.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 188.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 124.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 182.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 227
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 123
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 212.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 621.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 986.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 166.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 268.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 192.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 650
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 660.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 842.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 438.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 628.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 303.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 332.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 429.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 349.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 445.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 568.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 265.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 562.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 1104.9
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 1726
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 502
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 578.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 588.1
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 622.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 629.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 800.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 386.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 614.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 302
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 303.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 426.7
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 326.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 439.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 542.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 255.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 540.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 1063.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 1658.4
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 488.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 553.6
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Tegelikult täidetud ametikohad",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 553.8
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Eesti kokku",
+"value": 89.3
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Harju maakond",
+"value": 100.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tallinn",
+"value": 136.5
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Hiiu maakond",
+"value": 79.2
+},
+{
+"ContentsCode": "Tervishoiutöötajad",
+"Aasta": "2025",
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Ida-Viru maakond",
+"value": 66.8
+},
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 8288.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Jõgeva maakond",
+"value": 0
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 11728.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Järva maakond",
+"value": 3
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 11875.6
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne maakond",
+"value": 51
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 17683.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Lääne-Viru maakond",
+"value": 39.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 10383.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Põlva maakond",
+"value": 86.1
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 15005.1
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Pärnu maakond",
+"value": 67.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 18773.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Rapla maakond",
+"value": 19.9
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 15129.6
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Saare maakond",
+"value": 7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 12112.7
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Tartu maakond",
+"value": 184.7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 11517.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "..Tartu",
+"value": 302.2
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 9741.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Valga maakond",
+"value": 100.2
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 8807.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Viljandi maakond",
+"value": 45.7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 7632.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Tervishoiutöötajad kokku",
+"Maakond": "Võru maakond",
+"value": 6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 7868.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Eesti kokku",
+"value": 13.1
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 9938.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Harju maakond",
+"value": 11.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 9041
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "..Tallinn",
+"value": 16
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 14107.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Hiiu maakond",
+"value": 14.4
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 7960.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Ida-Viru maakond",
+"value": 17.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 12143
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Jõgeva maakond",
+"value": 0
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 15058.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Järva maakond",
+"value": 0
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 11066.7
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Lääne maakond",
+"value": 2.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 7577
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Lääne-Viru maakond",
+"value": 3.8
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 7176.1
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Põlva maakond",
+"value": 12.1
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 7194.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Pärnu maakond",
+"value": 10.9
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 7790.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Rapla maakond",
+"value": 1.8
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 7181.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Saare maakond",
+"value": 0.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 8494.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Tartu maakond",
+"value": 34.9
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Eesti",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 12256.2
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "..Tartu",
+"value": 57.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 9855.7
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Valga maakond",
+"value": 7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 14847.2
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Viljandi maakond",
+"value": 7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 8687.2
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Arstid",
+"Maakond": "Võru maakond",
+"value": 5.4
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 12981.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Eesti kokku",
+"value": 38.9
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 15742.7
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Harju maakond",
+"value": 44.2
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 12197.5
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tallinn",
+"value": 60.1
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 10357.1
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Hiiu maakond",
+"value": 34.8
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 9514.2
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Ida-Viru maakond",
+"value": 22.8
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 8132.6
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Jõgeva maakond",
+"value": 0
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 7896.2
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Järva maakond",
+"value": 2.7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 6753.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne maakond",
+"value": 22.3
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 7582.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Lääne-Viru maakond",
+"value": 15.4
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed ja naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 9714.1
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Põlva maakond",
+"value": 28
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 11109.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Pärnu maakond",
+"value": 31.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 16370.2
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Rapla maakond",
+"value": 6.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 9750.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Saare maakond",
+"value": 0.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 13326.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Tartu maakond",
+"value": 84.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 17365.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "..Tartu",
+"value": 137.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 14439.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Valga maakond",
+"value": 42.9
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 12609
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Viljandi maakond",
+"value": 22
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 11310.5
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "Õed ja ämmaemandad",
+"Maakond": "Võru maakond",
+"value": 0.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 8705.6
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Eesti kokku",
+"value": 37.3
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 8398.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Harju maakond",
+"value": 42
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 6532.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "..Tallinn",
+"value": 57
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 7041.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Hiiu maakond",
+"value": 25.2
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Mehed",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 8792.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Ida-Viru maakond",
+"value": 22.1
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "Vanuserühmad kokku",
-"value": 8736.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Jõgeva maakond",
+"value": 0
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-17",
-"value": 13259.4
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Järva maakond",
+"value": 2.7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "18 ja vanemad",
-"value": 7772.8
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Lääne maakond",
+"value": 22.3
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "0-4",
-"value": 12610.6
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Lääne-Viru maakond",
+"value": 13.2
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "5-14",
-"value": 14041
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Põlva maakond",
+"value": 28
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "15-24",
-"value": 9908.1
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Pärnu maakond",
+"value": 31
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "25-34",
-"value": 7886.1
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Rapla maakond",
+"value": 6.5
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "35-44",
-"value": 7516.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Saare maakond",
+"value": 0.6
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "45-54",
-"value": 7565.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Tartu maakond",
+"value": 82.7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "55-64",
-"value": 7450.3
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "..Tartu",
+"value": 134.4
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "65-74",
-"value": 6915.5
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Valga maakond",
+"value": 42.2
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "75-84",
-"value": 7843.6
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Viljandi maakond",
+"value": 21.7
 },
 {
-"ContentsCode": "Vigastuse tõttu ravi vajanud isikud",
+"ContentsCode": "Tervishoiutöötajad",
 "Aasta": "2025",
-"Elukoht": "Pärnu maakond",
-"Sugu": "Naised",
-"Välispõhjus (RHK-10)": "Vigastuste välispõhjused kokku (V01-Y34 või põhjus teadmata)",
-"Vanuserühm": "85 ja vanemad",
-"value": 9970.9
+"Näitaja": "Kordaja 100 000 elaniku kohta",
+"Tervishoiutöötajate ja täidetud ametikohtade arv": "Ületundidest tulenev täiendav täidetud ametikohtade arv",
+"Ametiala": "..Õed",
+"Maakond": "Võru maakond",
+"value": 0.6
 }
 ]
 }
